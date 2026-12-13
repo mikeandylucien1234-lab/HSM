@@ -1,0 +1,647 @@
+{
+ "title": "Pourquoi Haiti ressemble a l'Afrique",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "projection": "equirect",
+ "basemap": {
+  "style": "satellite"
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 4.2,
+   "fadeIn": 0.3,
+   "cam": {
+    "from": {
+     "lon": -50,
+     "lat": 15,
+     "span": 200
+    },
+    "to": {
+     "lon": -71.3,
+     "lat": 18.9,
+     "span": 8
+    },
+    "dur": 2.2
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "t0": 2.0,
+     "label": "HAÏTI",
+     "labelDy": -120
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Dominican Rep."
+     ],
+     "style": "solid",
+     "fill": "zoneBlue",
+     "t0": 2.5,
+     "label": "RÉP. DOMINICAINE",
+     "labelDy": 140
+    },
+    {
+     "type": "title",
+     "text": "MÊME ÎLE ?",
+     "t0": 0.2,
+     "y": 520
+    },
+    {
+     "type": "caption",
+     "text": "Haïti et la *République dominicaine*",
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 4.2,
+   "end": 7.6,
+   "cam": {
+    "from": {
+     "lon": -71.3,
+     "lat": 18.9,
+     "span": 8
+    },
+    "to": {
+     "lon": -72.4,
+     "lat": 19,
+     "span": 6
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "glow",
+     "t0": 0.2,
+     "spotlight": 0.4
+    },
+    {
+     "type": "icon",
+     "icon": "question",
+     "lon": -72.4,
+     "lat": 20.4,
+     "color": "white",
+     "size": 90,
+     "t0": 1.2
+    },
+    {
+     "type": "caption",
+     "text": "mais Haïti ressemble plus à l'*Afrique*",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "start": 7.6,
+   "end": 12.4,
+   "flash": true,
+   "cam": {
+    "lon": -72.6,
+    "lat": 19,
+    "span": 5
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "t0": 0.1
+    },
+    {
+     "type": "tag",
+     "text": "SAINT-DOMINGUE · 1789",
+     "x": 60,
+     "y": 200,
+     "t0": 0.2
+    },
+    {
+     "type": "icon",
+     "icon": "ship",
+     "points": [
+      [
+       -73.6,
+       18.2
+      ],
+      [
+       -72.4,
+       20.1
+      ],
+      [
+       -71.9,
+       18.1
+      ]
+     ],
+     "color": "white",
+     "size": 64,
+     "t0": 1.4,
+     "stagger": 0.2
+    },
+    {
+     "type": "caption",
+     "text": "la colonie la plus *riche* de France",
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 12.4,
+   "end": 18.4,
+   "bg": "blueprint",
+   "elements": [
+    {
+     "type": "label",
+     "x": 540,
+     "y": 380,
+     "text": "RECENSEMENT DE 1789",
+     "size": 52,
+     "t0": 0.1
+    },
+    {
+     "type": "people",
+     "x": 300,
+     "y": 760,
+     "count": 70,
+     "cols": 10,
+     "size": 30,
+     "color": "orange",
+     "t0": 0.4
+    },
+    {
+     "type": "people",
+     "x": 800,
+     "y": 760,
+     "count": 5,
+     "cols": 5,
+     "size": 30,
+     "color": "white",
+     "t0": 1.0
+    },
+    {
+     "type": "number",
+     "x": 300,
+     "y": 1130,
+     "t0": 0.6,
+     "text": "434 000"
+    },
+    {
+     "type": "number",
+     "x": 800,
+     "y": 1130,
+     "text": "31 000",
+     "t0": 2.2
+    },
+    {
+     "type": "label",
+     "x": 300,
+     "y": 1230,
+     "text": "esclaves",
+     "size": 40,
+     "t0": 0.8
+    },
+    {
+     "type": "label",
+     "x": 800,
+     "y": 1230,
+     "text": "Blancs",
+     "size": 40,
+     "t0": 2.3
+    },
+    {
+     "type": "caption",
+     "text": "*434 000* esclaves pour *31 000* Blancs",
+     "y": 1500,
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "start": 18.4,
+   "end": 25.2,
+   "flash": true,
+   "cam": {
+    "from": {
+     "lon": -40,
+     "lat": 10,
+     "span": 140
+    },
+    "to": {
+     "lon": -30,
+     "lat": 8,
+     "span": 125
+    },
+    "dur": 6
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "t0": 0.1
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Benin",
+      "Togo",
+      "Nigeria"
+     ],
+     "style": "glow",
+     "t0": 0.6,
+     "label": "BÉNIN",
+     "labelAt": [
+      2.3,
+      12.5
+     ]
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Congo",
+      "Dem. Rep. Congo",
+      "Angola"
+     ],
+     "style": "glow",
+     "t0": 1.4,
+     "label": "CONGO",
+     "labelAt": [
+      18,
+      -2
+     ]
+    },
+    {
+     "type": "arrow",
+     "from": [
+      2.3,
+      6.5
+     ],
+     "to": [
+      -72.4,
+      19
+     ],
+     "bend": 0.25,
+     "color": "yellow",
+     "t0": 2.2
+    },
+    {
+     "type": "arrow",
+     "from": [
+      12.5,
+      -6
+     ],
+     "to": [
+      -72.4,
+      18.6
+     ],
+     "bend": 0.3,
+     "color": "yellow",
+     "t0": 2.8
+    },
+    {
+     "type": "caption",
+     "text": "arrivés du *Bénin*, du *Congo*",
+     "t0": 0.2,
+     "t1": 3.95,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "avec leurs *langues* et leurs *croyances*",
+     "t0": 4.0
+    }
+   ]
+  },
+  {
+   "start": 25.2,
+   "end": 32.0,
+   "flash": true,
+   "cam": {
+    "from": {
+     "lon": -72.6,
+     "lat": 19,
+     "span": 7
+    },
+    "to": {
+     "lon": -72.6,
+     "lat": 19,
+     "span": 5
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "glow",
+     "spotlight": 0.6,
+     "t0": 0.1
+    },
+    {
+     "type": "title",
+     "text": "1804",
+     "t0": 0.3,
+     "y": 560,
+     "size": 140
+    },
+    {
+     "type": "icon",
+     "icon": "flag",
+     "lon": -73.2,
+     "lat": 17.9,
+     "color": "red",
+     "size": 90,
+     "t0": 1.4
+    },
+    {
+     "type": "caption",
+     "text": "la révolte, puis l'indépendance",
+     "t0": 0.2,
+     "t1": 3.1500000000000004,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "la première *république noire*",
+     "t0": 3.2
+    }
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 39.0,
+   "cam": {
+    "from": {
+     "lon": -50,
+     "lat": 30,
+     "span": 110
+    },
+    "to": {
+     "lon": -38,
+     "lat": 33,
+     "span": 95
+    },
+    "dur": 6
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "t0": 0.1
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "France"
+     ],
+     "style": "solid",
+     "fill": "zoneBlue",
+     "t0": 0.6,
+     "label": "FRANCE",
+     "labelDy": -90
+    },
+    {
+     "type": "arrow",
+     "from": [
+      -72.4,
+      19
+     ],
+     "to": [
+      2,
+      46.5
+     ],
+     "bend": -0.25,
+     "color": "yellow",
+     "t0": 1.4
+    },
+    {
+     "type": "tag",
+     "text": "1825",
+     "x": 60,
+     "y": 200,
+     "t0": 0.4
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 1250,
+     "text": "150 M francs",
+     "size": 96,
+     "t0": 2.6
+    },
+    {
+     "type": "caption",
+     "text": "la France exige *150 millions*",
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 39.0,
+   "end": 46.0,
+   "cam": {
+    "lon": -72.6,
+    "lat": 19,
+    "span": 5
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "glow",
+     "spotlight": 0.75,
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "lon": -73.4,
+     "lat": 20.2,
+     "text": "créole",
+     "size": 64,
+     "color": "yellow",
+     "t0": 1.4
+    },
+    {
+     "type": "label",
+     "lon": -72.0,
+     "lat": 17.9,
+     "text": "vaudou",
+     "size": 64,
+     "color": "yellow",
+     "t0": 2.4
+    },
+    {
+     "type": "caption",
+     "text": "isolé, Haïti grandit en *vase clos*",
+     "t0": 0.2,
+     "t1": 3.5500000000000003,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "la culture des *ancêtres*",
+     "t0": 3.6
+    }
+   ]
+  },
+  {
+   "start": 46.0,
+   "end": 52.4,
+   "flash": true,
+   "cam": {
+    "from": {
+     "lon": -50,
+     "lat": 28,
+     "span": 110
+    },
+    "to": {
+     "lon": -40,
+     "lat": 30,
+     "span": 100
+    },
+    "dur": 6
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Dominican Rep."
+     ],
+     "style": "solid",
+     "fill": "zoneBlue",
+     "t0": 0.1
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Spain"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "t0": 0.6,
+     "label": "ESPAGNE",
+     "labelDy": -90
+    },
+    {
+     "type": "arrow",
+     "from": [
+      -70.3,
+      18.8
+     ],
+     "to": [
+      -3.7,
+      40.4
+     ],
+     "bend": -0.2,
+     "color": "white",
+     "t0": 1.4
+    },
+    {
+     "type": "caption",
+     "text": "les Dominicains, liés à l'*Espagne*",
+     "t0": 0.2,
+     "t1": 3.35,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "se *métissent*",
+     "t0": 3.4
+    }
+   ]
+  },
+  {
+   "start": 52.4,
+   "end": 58.6,
+   "fadeOut": 0.6,
+   "cam": {
+    "from": {
+     "lon": -71.3,
+     "lat": 18.9,
+     "span": 6
+    },
+    "to": {
+     "lon": -71.3,
+     "lat": 18.9,
+     "span": 9
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "t0": 0.1
+    },
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Dominican Rep."
+     ],
+     "style": "solid",
+     "fill": "zoneBlue",
+     "t0": 0.1
+    },
+    {
+     "type": "title",
+     "text": "MÊME ÎLE,\nDEUX HISTOIRES",
+     "t0": 0.4,
+     "y": 520,
+     "size": 80
+    },
+    {
+     "type": "caption",
+     "text": "Haïti n'a pas oublié l'Afrique :",
+     "t0": 2.4,
+     "t1": 3.95,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "il l'a *gardée* en se battant pour sa *liberté*",
+     "t0": 4.0
+    }
+   ]
+  }
+ ]
+}
