@@ -3,27 +3,465 @@
  "width": 1080,
  "height": 1920,
  "fps": 30,
- "projection": "equirect",
- "basemap": {
-  "style": "satellite"
+ "maps": {
+  "m1": {
+   "src": "map1.png",
+   "points": [
+    [
+     200,
+     215,
+     -81.1,
+     25.1
+    ],
+    [
+     340,
+     300,
+     -71.0,
+     19.0
+    ],
+    [
+     155,
+     250,
+     -84.9,
+     21.9
+    ],
+    [
+     410,
+     315,
+     -66.4,
+     18.2
+    ],
+    [
+     120,
+     265,
+     -86.8,
+     21.6
+    ],
+    [
+     490,
+     415,
+     -61.5,
+     10.6
+    ],
+    [
+     330,
+     405,
+     -71.7,
+     12.4
+    ],
+    [
+     865,
+     685,
+     -35.2,
+     -5.5
+    ],
+    [
+     630,
+     590,
+     -50,
+     0
+    ],
+    [
+     990,
+     415,
+     -23.6,
+     15.1
+    ],
+    [
+     1060,
+     430,
+     -17.5,
+     14.7
+    ],
+    [
+     1095,
+     215,
+     -15.5,
+     28.1
+    ],
+    [
+     1250,
+     120,
+     -5.6,
+     36
+    ],
+    [
+     1180,
+     555,
+     -7.7,
+     4.4
+    ],
+    [
+     1330,
+     545,
+     3.4,
+     6.4
+    ],
+    [
+     1405,
+     635,
+     8.7,
+     -0.6
+    ],
+    [
+     1410,
+     580,
+     8.7,
+     3.5
+    ],
+    [
+     1460,
+     730,
+     12.3,
+     -6.0
+    ],
+    [
+     1205,
+     55,
+     -9.3,
+     42.9
+    ]
+   ],
+   "margin": 20
+  },
+  "m2": {
+   "src": "map2.png",
+   "points": [
+    [
+     690,
+     118,
+     -72.8,
+     20.04
+    ],
+    [
+     330,
+     300,
+     -73.4,
+     19.83
+    ],
+    [
+     20,
+     800,
+     -74.45,
+     18.33
+    ],
+    [
+     295,
+     975,
+     -73.9,
+     18.02
+    ],
+    [
+     560,
+     630,
+     -73.05,
+     18.85
+    ],
+    [
+     800,
+     690,
+     -72.34,
+     18.55
+    ],
+    [
+     650,
+     545,
+     -72.7,
+     19.1
+    ],
+    [
+     1105,
+     270,
+     -71.75,
+     19.72
+    ],
+    [
+     1160,
+     1015,
+     -71.75,
+     18.05
+    ],
+    [
+     1150,
+     590,
+     -71.85,
+     18.85
+    ],
+    [
+     700,
+     180,
+     -72.83,
+     19.94
+    ],
+    [
+     900,
+     905,
+     -72.53,
+     18.23
+    ],
+    [
+     375,
+     958,
+     -73.65,
+     18.07
+    ],
+    [
+     130,
+     700,
+     -74.12,
+     18.65
+    ]
+   ]
+  },
+  "m3": {
+   "src": "map3.png",
+   "points": [
+    [
+     15,
+     680,
+     -74.45,
+     18.33
+    ],
+    [
+     130,
+     400,
+     -73.4,
+     19.83
+    ],
+    [
+     320,
+     640,
+     -72.34,
+     18.55
+    ],
+    [
+     240,
+     605,
+     -73.05,
+     18.85
+    ],
+    [
+     290,
+     285,
+     -72.8,
+     20.04
+    ],
+    [
+     510,
+     370,
+     -71.75,
+     19.72
+    ],
+    [
+     550,
+     795,
+     -71.75,
+     18.03
+    ],
+    [
+     600,
+     890,
+     -71.42,
+     17.6
+    ],
+    [
+     1210,
+     660,
+     -68.32,
+     18.61
+    ],
+    [
+     1155,
+     795,
+     -68.7,
+     18.15
+    ],
+    [
+     970,
+     415,
+     -69.18,
+     19.3
+    ],
+    [
+     400,
+     375,
+     -72.2,
+     19.77
+    ],
+    [
+     830,
+     760,
+     -69.9,
+     18.47
+    ],
+    [
+     420,
+     740,
+     -72.53,
+     18.23
+    ],
+    [
+     155,
+     780,
+     -73.9,
+     18.02
+    ],
+    [
+     700,
+     350,
+     -70.69,
+     19.8
+    ],
+    [
+     205,
+     770,
+     -73.65,
+     18.07
+    ]
+   ]
+  },
+  "m4": {
+   "src": "map4.png",
+   "points": [
+    [
+     215,
+     450,
+     -81.1,
+     25.1
+    ],
+    [
+     165,
+     495,
+     -84.9,
+     21.9
+    ],
+    [
+     360,
+     560,
+     -71,
+     19
+    ],
+    [
+     425,
+     570,
+     -66.4,
+     18.2
+    ],
+    [
+     520,
+     675,
+     -61.5,
+     10.6
+    ],
+    [
+     905,
+     915,
+     -35.2,
+     -5.5
+    ],
+    [
+     690,
+     800,
+     -50,
+     0
+    ],
+    [
+     550,
+     215,
+     -53,
+     46.6
+    ],
+    [
+     440,
+     215,
+     -63.6,
+     44.6
+    ],
+    [
+     750,
+     95,
+     -43.5,
+     59.8
+    ],
+    [
+     1205,
+     125,
+     -10,
+     53
+    ],
+    [
+     1290,
+     220,
+     -4.5,
+     48.4
+    ],
+    [
+     1225,
+     260,
+     -9.3,
+     42.9
+    ],
+    [
+     1285,
+     365,
+     -5.6,
+     36
+    ],
+    [
+     1130,
+     480,
+     -15.5,
+     28.1
+    ],
+    [
+     975,
+     655,
+     -23.6,
+     15.1
+    ],
+    [
+     1120,
+     700,
+     -17.5,
+     14.7
+    ],
+    [
+     1240,
+     840,
+     -7.7,
+     4.4
+    ],
+    [
+     275,
+     330,
+     -75.5,
+     35.2
+    ]
+   ],
+   "margin": 20
+  }
  },
+ "audio": "vo.mp3",
  "shots": [
   {
    "start": 0,
-   "end": 4.2,
+   "end": 3.59,
+   "map": "m3",
    "fadeIn": 0.3,
    "cam": {
     "from": {
-     "lon": -50,
-     "lat": 15,
-     "span": 200
+     "fit": true,
+     "zoom": 1.0,
+     "x": 380,
+     "y": 560
     },
     "to": {
-     "lon": -71.3,
-     "lat": 18.9,
-     "span": 8
+     "fit": true,
+     "zoom": 1.05,
+     "x": 760,
+     "y": 560
     },
-    "dur": 2.2
+    "ease": "inOut"
    },
    "elements": [
     {
@@ -34,9 +472,11 @@
      ],
      "style": "solid",
      "fill": "orange",
-     "t0": 2.0,
+     "t0": 0.5,
      "label": "HAÏTI",
-     "labelDy": -120
+     "labelDy": -110,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "region",
@@ -46,36 +486,39 @@
      ],
      "style": "solid",
      "fill": "zoneBlue",
-     "t0": 2.5,
+     "t0": 1.3,
      "label": "RÉP. DOMINICAINE",
-     "labelDy": 140
+     "labelDy": 130,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "title",
      "text": "MÊME ÎLE ?",
-     "t0": 0.2,
-     "y": 520
+     "t0": 0.1,
+     "y": 420
     },
     {
      "type": "caption",
      "text": "Haïti et la *République dominicaine*",
-     "t0": 0.2
+     "t0": 0.1
     }
    ]
   },
   {
-   "start": 4.2,
-   "end": 7.6,
+   "start": 3.59,
+   "end": 8.27,
+   "map": "m3",
    "cam": {
     "from": {
-     "lon": -71.3,
-     "lat": 18.9,
-     "span": 8
+     "fit": true,
+     "zoom": 1.15
     },
     "to": {
-     "lon": -72.4,
-     "lat": 19,
-     "span": 6
+     "fit": true,
+     "zoom": 1.3,
+     "x": 330,
+     "y": 560
     }
    },
    "elements": [
@@ -86,33 +529,48 @@
       "Haiti"
      ],
      "style": "glow",
+     "spotlight": 0.5,
      "t0": 0.2,
-     "spotlight": 0.4
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "icon",
      "icon": "question",
-     "lon": -72.4,
-     "lat": 20.4,
+     "x": 540,
+     "y": 560,
      "color": "white",
-     "size": 90,
-     "t0": 1.2
+     "size": 110,
+     "t0": 3.76
     },
     {
      "type": "caption",
-     "text": "mais Haïti ressemble plus à l'*Afrique*",
-     "t0": 0.1
+     "text": "Haïti ressemble plus à l'*Afrique*",
+     "t0": 0.1,
+     "t1": 3.7,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "*Pourquoi ?*",
+     "t0": 3.76
     }
    ]
   },
   {
-   "start": 7.6,
-   "end": 12.4,
+   "start": 8.27,
+   "end": 15.1,
+   "map": "m2",
    "flash": true,
    "cam": {
-    "lon": -72.6,
-    "lat": 19,
-    "span": 5
+    "from": {
+     "fit": true,
+     "zoom": 1.0
+    },
+    "to": {
+     "fit": true,
+     "zoom": 1.2
+    }
    },
    "elements": [
     {
@@ -123,47 +581,101 @@
      ],
      "style": "solid",
      "fill": "orange",
-     "t0": 0.1
+     "t0": 0.3,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "tag",
      "text": "SAINT-DOMINGUE · 1789",
      "x": 60,
-     "y": 200,
+     "y": 220,
      "t0": 0.2
+    },
+    {
+     "type": "caption",
+     "text": "Retour en *1789*",
+     "t0": 0.1,
+     "t1": 2.4,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "Saint-Domingue, la colonie la plus *riche* de France",
+     "t0": 2.45
+    }
+   ]
+  },
+  {
+   "start": 15.1,
+   "end": 18.75,
+   "map": "m2",
+   "cam": {
+    "from": {
+     "fit": true,
+     "zoom": 1.2
+    },
+    "to": {
+     "fit": true,
+     "zoom": 1.5,
+     "x": 700,
+     "y": 650
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "Haiti"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "opacity": 0.4,
+     "t0": 0,
+     "dur": 0.01,
+     "sfx": false,
+     "outlineWidth": 3
     },
     {
      "type": "icon",
      "icon": "ship",
      "points": [
-      [
-       -73.6,
-       18.2
-      ],
-      [
-       -72.4,
-       20.1
-      ],
-      [
-       -71.9,
-       18.1
-      ]
+      {
+       "ix": 600,
+       "iy": 470
+      },
+      {
+       "ix": 430,
+       "iy": 880
+      },
+      {
+       "ix": 980,
+       "iy": 960
+      }
      ],
      "color": "white",
-     "size": 64,
-     "t0": 1.4,
-     "stagger": 0.2
+     "size": 70,
+     "t0": 0.2,
+     "stagger": 0.25
     },
     {
      "type": "caption",
-     "text": "la colonie la plus *riche* de France",
-     "t0": 0.2
+     "text": "sucre, café…",
+     "t0": 0.1,
+     "t1": 1.6,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "tout repose sur l'*esclavage*",
+     "t0": 1.65
     }
    ]
   },
   {
-   "start": 12.4,
-   "end": 18.4,
+   "start": 18.75,
+   "end": 24.48,
    "bg": "blueprint",
    "elements": [
     {
@@ -182,7 +694,22 @@
      "cols": 10,
      "size": 30,
      "color": "orange",
-     "t0": 0.4
+     "t0": 0.6
+    },
+    {
+     "type": "number",
+     "x": 300,
+     "y": 1130,
+     "text": "434 000",
+     "t0": 2.2
+    },
+    {
+     "type": "label",
+     "x": 300,
+     "y": 1230,
+     "text": "esclaves",
+     "size": 40,
+     "t0": 2.3
     },
     {
      "type": "people",
@@ -192,29 +719,14 @@
      "cols": 5,
      "size": 30,
      "color": "white",
-     "t0": 1.0
-    },
-    {
-     "type": "number",
-     "x": 300,
-     "y": 1130,
-     "t0": 0.6,
-     "text": "434 000"
+     "t0": 4.1
     },
     {
      "type": "number",
      "x": 800,
      "y": 1130,
      "text": "31 000",
-     "t0": 2.2
-    },
-    {
-     "type": "label",
-     "x": 300,
-     "y": 1230,
-     "text": "esclaves",
-     "size": 40,
-     "t0": 0.8
+     "t0": 4.3
     },
     {
      "type": "label",
@@ -222,7 +734,7 @@
      "y": 1230,
      "text": "Blancs",
      "size": 40,
-     "t0": 2.3
+     "t0": 4.4
     },
     {
      "type": "caption",
@@ -233,21 +745,26 @@
    ]
   },
   {
-   "start": 18.4,
-   "end": 25.2,
+   "start": 24.48,
+   "end": 30.99,
+   "map": "m1",
    "flash": true,
    "cam": {
     "from": {
-     "lon": -40,
-     "lat": 10,
-     "span": 140
+     "fit": true,
+     "zoom": 1.0,
+     "x": 1320,
+     "y": 620
     },
     "to": {
-     "lon": -30,
-     "lat": 8,
-     "span": 125
+     "fit": true,
+     "zoom": 1.0,
+     "x": 380,
+     "y": 380
     },
-    "dur": 6
+    "t0": 0.3,
+    "dur": 4.5,
+    "ease": "inOut"
    },
    "elements": [
     {
@@ -269,11 +786,11 @@
       "Nigeria"
      ],
      "style": "glow",
-     "t0": 0.6,
+     "t0": 1.4,
      "label": "BÉNIN",
      "labelAt": [
       2.3,
-      12.5
+      11
      ]
     },
     {
@@ -285,69 +802,72 @@
       "Angola"
      ],
      "style": "glow",
-     "t0": 1.4,
+     "t0": 2.4,
      "label": "CONGO",
      "labelAt": [
-      18,
-      -2
+      16,
+      -3
      ]
     },
     {
      "type": "arrow",
      "from": [
       2.3,
-      6.5
+      6.3
      ],
      "to": [
       -72.4,
-      19
+      18.9
      ],
      "bend": 0.25,
      "color": "yellow",
-     "t0": 2.2
+     "t0": 2.0
     },
     {
      "type": "arrow",
      "from": [
-      12.5,
+      12,
       -6
      ],
      "to": [
       -72.4,
-      18.6
+      18.7
      ],
      "bend": 0.3,
      "color": "yellow",
-     "t0": 2.8
+     "t0": 2.9
     },
     {
      "type": "caption",
-     "text": "arrivés du *Bénin*, du *Congo*",
-     "t0": 0.2,
-     "t1": 3.95,
+     "text": "arrivés d'*Afrique* : du *Bénin*, du *Congo*",
+     "t0": 0.1,
+     "t1": 4.2,
      "outDur": 0.15
     },
     {
      "type": "caption",
-     "text": "avec leurs *langues* et leurs *croyances*",
-     "t0": 4.0
+     "text": "avec leurs *langues*, leurs *croyances*",
+     "t0": 4.25
     }
    ]
   },
   {
-   "start": 25.2,
-   "end": 32.0,
+   "start": 30.99,
+   "end": 37.85,
+   "map": "m3",
    "flash": true,
    "cam": {
     "from": {
-     "lon": -72.6,
-     "lat": 19,
-     "span": 7
+     "fit": true,
+     "zoom": 1.2,
+     "x": 330,
+     "y": 560
     },
     "to": {
-     "lon": -72.6,
-     "lat": 19,
-     "span": 5
+     "fit": true,
+     "zoom": 1.35,
+     "x": 330,
+     "y": 560
     }
    },
    "elements": [
@@ -358,54 +878,68 @@
       "Haiti"
      ],
      "style": "glow",
-     "spotlight": 0.6,
-     "t0": 0.1
+     "spotlight": 0.65,
+     "t0": 0.1,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "title",
      "text": "1804",
      "t0": 0.3,
-     "y": 560,
-     "size": 140
+     "y": 420,
+     "size": 150
     },
     {
      "type": "icon",
      "icon": "flag",
-     "lon": -73.2,
-     "lat": 17.9,
+     "x": 540,
+     "y": 1250,
      "color": "red",
-     "size": 90,
-     "t0": 1.4
+     "size": 100,
+     "t0": 1.6
     },
     {
      "type": "caption",
-     "text": "la révolte, puis l'indépendance",
-     "t0": 0.2,
-     "t1": 3.1500000000000004,
+     "text": "Puis, en *1804*",
+     "t0": 0.1,
+     "t1": 1.45,
+     "outDur": 0.15
+    },
+    {
+     "type": "caption",
+     "text": "ils se *révoltent*, chassent les colons",
+     "t0": 1.5,
+     "t1": 3.6,
      "outDur": 0.15
     },
     {
      "type": "caption",
      "text": "la première *république noire*",
-     "t0": 3.2
+     "t0": 3.65
     }
    ]
   },
   {
-   "start": 32.0,
-   "end": 39.0,
+   "start": 37.85,
+   "end": 45.92,
+   "map": "m4",
    "cam": {
     "from": {
-     "lon": -50,
-     "lat": 30,
-     "span": 110
+     "fit": true,
+     "zoom": 1.0,
+     "x": 380,
+     "y": 560
     },
     "to": {
-     "lon": -38,
-     "lat": 33,
-     "span": 95
+     "fit": true,
+     "zoom": 1.0,
+     "x": 1240,
+     "y": 330
     },
-    "dur": 6
+    "t0": 1.0,
+    "dur": 3.0,
+    "ease": "inOut"
    },
    "elements": [
     {
@@ -426,9 +960,16 @@
      ],
      "style": "solid",
      "fill": "zoneBlue",
-     "t0": 0.6,
+     "t0": 2.0,
      "label": "FRANCE",
-     "labelDy": -90
+     "labelDy": -80
+    },
+    {
+     "type": "tag",
+     "text": "1825",
+     "x": 60,
+     "y": 220,
+     "t0": 1.95
     },
     {
      "type": "arrow",
@@ -442,14 +983,7 @@
      ],
      "bend": -0.25,
      "color": "yellow",
-     "t0": 1.4
-    },
-    {
-     "type": "tag",
-     "text": "1825",
-     "x": 60,
-     "y": 200,
-     "t0": 0.4
+     "t0": 2.6
     },
     {
      "type": "number",
@@ -457,22 +991,36 @@
      "y": 1250,
      "text": "150 M francs",
      "size": 96,
-     "t0": 2.6
+     "t0": 4.0
+    },
+    {
+     "type": "caption",
+     "text": "le monde lui tourne le *dos*",
+     "t0": 0.1,
+     "t1": 1.9,
+     "outDur": 0.15
     },
     {
      "type": "caption",
      "text": "la France exige *150 millions*",
-     "t0": 0.2
+     "t0": 1.95
     }
    ]
   },
   {
-   "start": 39.0,
-   "end": 46.0,
+   "start": 45.92,
+   "end": 52.07,
+   "map": "m2",
+   "flash": true,
    "cam": {
-    "lon": -72.6,
-    "lat": 19,
-    "span": 5
+    "from": {
+     "fit": true,
+     "zoom": 1.0
+    },
+    "to": {
+     "fit": true,
+     "zoom": 1.05
+    }
    },
    "elements": [
     {
@@ -483,56 +1031,63 @@
      ],
      "style": "glow",
      "spotlight": 0.75,
-     "t0": 0.1
+     "t0": 0.1,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "label",
-     "lon": -73.4,
-     "lat": 20.2,
+     "ix": 480,
+     "iy": 240,
      "text": "créole",
-     "size": 64,
+     "size": 70,
      "color": "yellow",
-     "t0": 1.4
+     "t0": 2.95
     },
     {
      "type": "label",
-     "lon": -72.0,
-     "lat": 17.9,
+     "ix": 560,
+     "iy": 1060,
      "text": "vaudou",
-     "size": 64,
+     "size": 70,
      "color": "yellow",
-     "t0": 2.4
+     "t0": 3.6
     },
     {
      "type": "caption",
      "text": "isolé, Haïti grandit en *vase clos*",
-     "t0": 0.2,
-     "t1": 3.5500000000000003,
+     "t0": 0.1,
+     "t1": 2.9,
      "outDur": 0.15
     },
     {
      "type": "caption",
-     "text": "la culture des *ancêtres*",
-     "t0": 3.6
+     "text": "le *créole*, le *vaudou*, les *ancêtres*",
+     "t0": 2.95
     }
    ]
   },
   {
-   "start": 46.0,
-   "end": 52.4,
+   "start": 52.07,
+   "end": 56.03,
+   "map": "m4",
    "flash": true,
    "cam": {
     "from": {
-     "lon": -50,
-     "lat": 28,
-     "span": 110
+     "fit": true,
+     "zoom": 1.0,
+     "x": 380,
+     "y": 560
     },
     "to": {
-     "lon": -40,
-     "lat": 30,
-     "span": 100
+     "fit": true,
+     "zoom": 1.0,
+     "x": 1230,
+     "y": 360
     },
-    "dur": 6
+    "t0": 0.3,
+    "dur": 2.5,
+    "ease": "inOut"
    },
    "elements": [
     {
@@ -553,9 +1108,9 @@
      ],
      "style": "solid",
      "fill": "zoneRed",
-     "t0": 0.6,
+     "t0": 0.8,
      "label": "ESPAGNE",
-     "labelDy": -90
+     "labelDy": -80
     },
     {
      "type": "arrow",
@@ -569,37 +1124,42 @@
      ],
      "bend": -0.2,
      "color": "white",
-     "t0": 1.4
+     "t0": 1.2
     },
     {
      "type": "caption",
      "text": "les Dominicains, liés à l'*Espagne*",
-     "t0": 0.2,
-     "t1": 3.35,
+     "t0": 0.1,
+     "t1": 2.5,
      "outDur": 0.15
     },
     {
      "type": "caption",
-     "text": "se *métissent*",
-     "t0": 3.4
+     "text": "et qui se *métissent*",
+     "t0": 2.55
     }
    ]
   },
   {
-   "start": 52.4,
-   "end": 58.6,
+   "start": 56.03,
+   "end": 63.08,
+   "map": "m3",
    "fadeOut": 0.6,
    "cam": {
     "from": {
-     "lon": -71.3,
-     "lat": 18.9,
-     "span": 6
+     "fit": true,
+     "zoom": 1.0,
+     "x": 330,
+     "y": 560
     },
     "to": {
-     "lon": -71.3,
-     "lat": 18.9,
-     "span": 9
-    }
+     "fit": true,
+     "zoom": 1.0,
+     "x": 610,
+     "y": 560
+    },
+    "dur": 3,
+    "ease": "inOut"
    },
    "elements": [
     {
@@ -610,7 +1170,9 @@
      ],
      "style": "solid",
      "fill": "orange",
-     "t0": 0.1
+     "t0": 0.1,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "region",
@@ -620,26 +1182,28 @@
      ],
      "style": "solid",
      "fill": "zoneBlue",
-     "t0": 0.1
+     "t0": 0.5,
+     "opacity": 0.4,
+     "outlineWidth": 3
     },
     {
      "type": "title",
      "text": "MÊME ÎLE,\nDEUX HISTOIRES",
-     "t0": 0.4,
-     "y": 520,
-     "size": 80
+     "t0": 0.2,
+     "y": 380,
+     "size": 84
     },
     {
      "type": "caption",
-     "text": "Haïti n'a pas oublié l'Afrique :",
-     "t0": 2.4,
-     "t1": 3.95,
+     "text": "Haïti n'a pas oublié l'*Afrique*",
+     "t0": 2.3,
+     "t1": 4.45,
      "outDur": 0.15
     },
     {
      "type": "caption",
      "text": "il l'a *gardée* en se battant pour sa *liberté*",
-     "t0": 4.0
+     "t0": 4.5
     }
    ]
   }
