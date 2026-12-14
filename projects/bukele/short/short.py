@@ -115,13 +115,14 @@ def make_card(path, w, border=12, blur=0, crop=None):
     c.alpha_composite(paper, (pad, pad)); return c
 CARD = {k: make_card(A + f, w) for k, (f, w) in dict(
     bar=("haiti_barricade.jpg", 380), sol=("sahel_soldats.jpg", 380), mrs=("marseille_cite.jpg", 380),
-    tat=("tatouages_gang.jpg", 900), gra=("graffiti_gang.jpg", 860), nb=("bukele_campagne_2019.jpg", 860),
+    tat=("tatouages_gang.jpg", 900), bur=("burkina_ville.jpg", 380), gra=("graffiti_gang.jpg", 860), nb=("bukele_campagne_2019.jpg", 860),
     man=("manifestation_familles.jpg", 860)).items()}
 THUMB = make_card(D + "thumb.png", 900); THUMB_B = make_card(D + "thumb.png", 900, blur=14)
 # CECOT clip (no text: first 1.5 s), ping-pong
 _tmp = tempfile.mkdtemp()
 subprocess.run(["ffmpeg", "-v", "error", "-t", "1.5", "-i", "/home/user/HSM/projects/bukele/vid_user.mp4", "-vf", "fps=15", f"{_tmp}/f%03d.jpg"], check=True)
-VID = [make_card(f, 470) for f in sorted(glob.glob(f"{_tmp}/f*.jpg"))]; VID = VID + VID[-2:0:-1]
+_fr = sorted(glob.glob(f"{_tmp}/f*.jpg"))
+VIDBG = [Image.eval(Image.open(f).convert("RGB").resize((W, H)).filter(ImageFilter.GaussianBlur(10)), lambda v: int(v * .32)) for f in _fr]; VIDBG = VIDBG + VIDBG[-2:0:-1]
 
 def paste_card(pil, card, cx, cy, rot, t, t0, t1=99, scale=1.0):
     if t < t0 or t > t1 + .3: return
@@ -180,10 +181,10 @@ def captions(d, t):
             x += f.getbbox(s)[2]
         y += 84
 
-SRC = [(0, "Photos : Port-au-Prince · Sahel · Marseille"), (t_mais, "Carte : Natural Earth (domaine public)"),
+SRC = [(0, "Photos : Port-au-Prince · Sahel · Burkina Faso · Marseille"), (t_mais, "Carte : Natural Earth (domaine public)"),
        (t_2015, "Source : chiffres officiels, gouvernement du Salvador"), (t_pro1, ""),
        (t_gang, "Photo : graffiti de gang au Salvador"), (t_hom, "Photo : Nayib Bukele, soirée électorale, 2019"),
-       (t_80, "Vidéo : gouvernement du Salvador · chiffres : CRS, gouvernement du Salvador"),
+       (t_80, "Chiffres : CRS · gouvernement du Salvador · vidéo : gouvernement du Salvador"),
        (t_aut, "Photo : proches de détenus (MOVIR), San Salvador"), (t_mod, "Carte : Natural Earth (domaine public)"), (t_rep, "")]
 def chrome(d, t):
     f = font(MONO, 30); s = "GRAIN DE SABLE"; w = f.getbbox(s)[2]
@@ -235,7 +236,7 @@ def frame(t):
     # S1 countries
     if t < t_mais + .6:
         out = ss((t - t_mais - .1) / .4)
-        for nm, t0, card, (px, py) in (("Haiti", t_hai, "bar", (260, 470)), ("Mali", t_mal, "sol", (800, 1040)), ("France", t_fra, "mrs", (790, 440))):
+        for nm, t0, card, (px, py) in (("Haiti", t_hai, "bar", (260, 470)), ("Mali", t_mal, "sol", (800, 1040)), ("Burkina Faso", t_bur, "bur", (300, 1060)), ("France", t_fra, "mrs", (790, 440))):
             if t >= t0: paste_card(pil, CARD[card], px, py, (-4 if px < 500 else 4), t, t0 + .1, t_mais)
         d = ImageDraw.Draw(pil, "RGBA")
         for nm, t0, lab, off in (("Haiti", t_hai, "HAÏTI", (-160, 40)), ("Mali", t_mal, "MALI", (-150, -70)), ("Burkina Faso", t_bur, "BURKINA FASO", (-120, 60)), ("France", t_fra, "FRANCE", (-230, 10))):
@@ -275,19 +276,49 @@ def frame(t):
             tag(d, (W / 2 + 60, 900), "PRÉSIDENT · 2019", t, t_nb + .6, (-40, 170))
         if t > t_jam + .8: stamp(pil, "DU JAMAIS VU", t, t_jam + .8, W / 2, 1000, -8, 90)
         d = ImageDraw.Draw(pil, "RGBA")
-    # S6 CECOT + counters
+    # S6 statistics : one animated infographic per figure, CECOT clip blurred behind
     if t_80 - .1 < t < t_aut + .3:
-        a = ss((t - t_80 + .1) / .3) * (1 - ss((t - t_aut) / .3)); pil = dim(pil, .78 * a)
-        vid = VID[int((t - t_80) * 15) % len(VID)]
-        paste_card(pil, vid, 300, 770, -2, t, t_80, t_aut)
-        d = ImageDraw.Draw(pil, "RGBA"); al = int(255 * a)
-        for k, (tk, num, lab, val) in enumerate(((t_80, 80000, "ARRESTATIONS", "+"), (t_40, 40000, "PLACES · CECOT", ""), (t_98, 98, "D'HOMICIDES", "-"))):
-            if t > tk:
-                u = ease((t - tk) / 1.0); v = int(num * u)
-                s = (f"{v:,}".replace(",", " ") + " +") if num == 80000 else (f"{v:,}".replace(",", " ") if num == 40000 else f"-{v} %")
-                y = 420 + 270 * k
-                d.text((560, y), s, font=font(SERIF, 112), fill=(RED if k != 1 else (245, 241, 230)) + (al,), stroke_width=4, stroke_fill=(0, 0, 0, al))
-                d.text((566, y + 130), lab, font=font(MONO, 36), fill=(235, 232, 222, al))
+        a = ss((t - t_80 + .1) / .3) * (1 - ss((t - t_aut) / .3)); al = int(255 * a)
+        bgv = VIDBG[int((t - t_80) * 15) % len(VIDBG)]
+        pil = Image.blend(pil.convert("RGB"), bgv, a).convert("RGBA"); d = ImageDraw.Draw(pil, "RGBA")
+        fN, fL = font(SERIF, 170), font(MONO, 40)
+        if t < t_40:        # 80 000 arrests: people grid filling
+            u = ease((t - t_80) / 1.6); v = int(80000 * u)
+            centered(d, 250, f"{v:,}".replace(",", " ") + " +", fN, RED + (al,), 6)
+            centered(d, 450, "ARRESTATIONS DEPUIS 2022", fL, (240, 236, 226, al))
+            cols, rows = 10, 8; n_on = int(cols * rows * u)
+            for k in range(cols * rows):
+                cx, cy = 165 + (k % cols) * 83, 580 + (k // cols) * 70
+                c = RED + (al,) if k < n_on else (90, 90, 86, int(al * .6))
+                d.ellipse([cx - 11, cy - 26, cx + 11, cy - 4], fill=c); d.rounded_rectangle([cx - 18, cy, cx + 18, cy + 36], radius=9, fill=c)
+            d.text((165, 1155), "1 SILHOUETTE = 1 000 PERSONNES", font=font(MONO, 26), fill=(200, 196, 186, al))
+        elif t < t_98:      # 40 000 places: prison gate closing
+            u = ease((t - t_40) / 1.3); v = int(40000 * u)
+            centered(d, 250, f"{v:,}".replace(",", " "), fN, (245, 241, 230, al), 6)
+            centered(d, 450, "PLACES AU CECOT", fL, (240, 236, 226, al))
+            centered(d, 505, "UNE DES PLUS GRANDES PRISONS AU MONDE", font(MONO, 30), RED + (al,))
+            g = ease((t - t_40 - .3) / 1.0); x0, x1, y0, y1 = 160, 920, 600, 1150
+            d.rectangle([x0, y0, x1, y1], outline=(200, 196, 186, al), width=8)
+            yb = y0 + (y1 - y0) * g
+            for k in range(11):
+                x = x0 + 30 + k * (x1 - x0 - 60) / 10; d.line([(x, y0), (x, yb)], fill=(170, 168, 160, al), width=14)
+            d.line([(x0, yb), (x1, yb)], fill=(170, 168, 160, al), width=16); d.line([(x0, y0 + 40), (x1, y0 + 40)], fill=(170, 168, 160, al), width=12)
+        else:               # -98 % homicides: bar chart dropping
+            u = ease((t - t_98) / 1.4)
+            centered(d, 250, f"-{int(98 * u)} %", fN, RED + (al,), 6)
+            centered(d, 450, "D'HOMICIDES", fL, (240, 236, 226, al))
+            base, top = 1130, 600; hmax = base - top
+            h1 = hmax; h2 = hmax * (1 - u * (1 - 1.3 / 106))
+            d.rectangle([230, base - h1, 450, base], fill=(150, 146, 138, al)); d.rectangle([630, base - h2, 850, base], fill=RED + (al,))
+            d.line([(180, base), (900, base)], fill=(220, 216, 206, al), width=4)
+            for x, yr, val, hh in ((340, "2015", "106", h1), (740, "2025", f"{106 - (106 - 1.3) * u:.1f}".replace(".", ","), h2)):
+                fv = font(SERIF, 64); w = fv.getbbox(val)[2]; d.text((x - w / 2, base - hh - 80), val, font=fv, fill=(245, 241, 230, al))
+                fy = font(MONO, 38); w = fy.getbbox(yr)[2]; d.text((x - w / 2, base + 20), yr, font=fy, fill=(220, 216, 206, al))
+            if u > .3:
+                ax = ease((u - .3) / .7); ex, ey = 465 + 140 * ax, 620 + 400 * ax
+                d.line([(465, 620), (ex, ey)], fill=RED + (al,), width=10)
+                if ax > .95: d.polygon([(ex - 25, ey - 30), (ex + 25, ey - 15), (ex + 5, ey + 25)], fill=RED + (al,))
+            centered(d, 505, "POUR 100 000 HABITANTS · 2015 → 2025", font(MONO, 30), RED + (al,))
     # S7 autre côté + promo 2
     if t_aut - .1 < t < t_mod + .3:
         a = ss((t - t_aut + .1) / .3) * (1 - ss((t - t_mod) / .3)); pil = dim(pil, .82 * a)
