@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 G0, G1 = 249.5, 340.7
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
-E.IMG = dict(nb=A + "bukele_portrait.jpg", crs=A + "crs_rapport.jpg", pol=A + "police_operation.jpg",
+E.IMG = dict(nb=A + "bukele_campagne_2019.jpg", crs=A + "crs_rapport.jpg", pol=A + "police_operation.jpg",
              cec=A + "cecot_aerien.jpg", maire=A + "bukele_maire.jpg")
 E.build_bg = lambda: build_bg(True)
 S = Scene()
@@ -48,7 +48,7 @@ def under_items(c, h, items):
     top, left = c[1] - h / 2, c[0] - NOTE_WD / 2 + 36
     return [((left, top + 121.6 + 44.2 * k + 32), (left + len(x) * 15.7, top + 121.6 + 44.2 * k + 32), t0, .4) for k, (x, t0) in enumerate(items)]
 S.UNDER = [((x0, y), (x1, y), t0, .4) for x0, x1, y, t0 in []]
-S.SRC = [(0, ""), (g(t_2019), "Photo : portrait officiel de Nayib Bukele"), (g(t_plan) - .3, "Carte : Natural Earth (domaine public)"),
+S.SRC = [(0, ""), (g(t_2019), "Photo : Nayib Bukele, soirée électorale, février 2019"), (g(t_plan) - .3, "Carte : Natural Earth (domaine public)"),
          (g(t_mars), "Document : Congressional Research Service, « El Salvador's State of Exception », févr. 2025"),
          (g(t_susp), "Source : Congressional Research Service, févr. 2025"),
          (g(t_pol), "Photo : opération de police au Salvador"),
@@ -117,7 +117,7 @@ S.UNDER = susp_lines()
 def build():
     E.add(E.make_paper([("SES PROMESSES", 30), ("", 18), ("> COMBATTRE LA CORRUPTION", 26), ("> MODERNISER LE PAYS", 26), ("> ROMPRE AVEC LES ANCIENNES", 26), ("  PRATIQUES POLITIQUES", 26)], NOTE_WD, 380), *PRO, -1, -1)
     E.add(E.make_card(E.IMG["maire"], 700), *MA, 2.5, -1)
-    E.add(E.make_card(E.IMG["nb"], 560), *NB2, -2, g(t_2019) - .2)
+    E.add(E.make_card(E.IMG["nb"], 820), *NB2, -2, g(t_2019) - .2)
     E.add(E.make_card(E.IMG["crs"], 760), *CRS, -2, g(t_mars) - .3)
     E.add(E.make_paper([("ÉTAT D'EXCEPTION : CE QUI CHANGE", 30), ("", 18)] + [(x, 26) for x, _ in SUSP_ITEMS], NOTE_WD, 380), *SUS, 1.5, g(t_susp) - .3)
     E.add(E.make_card(E.IMG["pol"], 1000), *POL, 2, g(t_pol) - .3)

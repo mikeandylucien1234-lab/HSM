@@ -9,9 +9,11 @@ W, H = E.W, E.H
 RED = E.RED
 
 # --- remove the sample video's hard-coded shakes / stamp / flash ---
-_src = inspect.getsource(E.render).replace("(53.55, 69.25)", "SHAKES").replace("for st in (69.25,):", "for st in FLASHES:")
+E._RENDER_SRC = inspect.getsource(E.render)
+_src = E._RENDER_SRC.replace("(53.55, 69.25)", "SHAKES").replace("for st in (69.25,):", "for st in FLASHES:")
 _src = _src.replace("if t > 53.55:", "if False:").replace("if 53.55 < t < 53.75:", "if False:")
 _src = _src.replace("if t < .5:", "if FADEIN and t < .5:")
+_src = _src.replace('im = cd["img"]', 'im = cd["vid"](t) if "vid" in cd else cd["img"]')
 E.SHAKES, E.FLASHES, E.FADEIN = (), (), True
 exec(_src, E.__dict__)
 
@@ -31,7 +33,7 @@ def world():
 def polys(name):
     geom = world()[world().name == name].geometry.iloc[0]
     gs = geom.geoms if geom.geom_type == "MultiPolygon" else [geom]
-    return [[LL(x, y) for x, y in p.exterior.coords] for p in gs]
+    return [[LL(x, y) for x, y in p.exterior.coords] for p in gs if name != "France" or p.centroid.x > -10]
 
 def build_bg(with_map=True):
     bg = np.zeros((E.WH, E.WW, 3), np.float32) + np.array([42, 40, 22], np.float32)
@@ -140,7 +142,7 @@ def run(main_file_globals):
 
 # --- alignment lookups (global voiceover time) -----------------------------
 import json as _json, re as _re
-ALIGN = _json.load(open("/home/user/HSM/projects/bukele/align.json"))
+ALIGN = _json.load(open("/home/user/HSM/projects/bukele/align.json")) + _json.load(open("/home/user/HSM/projects/bukele/align4.json"))
 def G(prefix, after=0.0, word=None):
     """start time of the first phrase starting with `prefix` (after `after`);
     with `word`, the estimated start of that word inside the phrase."""
@@ -159,3 +161,14 @@ def GE(prefix, after=0.0):
     raise KeyError(prefix)
 def _syl(w):
     w = w.lower(); n = len(_re.findall(r"[aeiouyàâäéèêëîïôöûùüœ]+", w)); return max(1, n)
+
+
+def add_video(path, wworld, cx, cy, rot, t0, start=0.0, dur=1.5, fps=12, crop=None, blur=False):
+    """Animated card: frames of a clip, ping-pong looped."""
+    import subprocess, tempfile, os, glob
+    d = tempfile.mkdtemp()
+    subprocess.run(["ffmpeg", "-v", "error", "-ss", str(start), "-t", str(dur), "-i", path, "-vf", f"fps={fps}" + (",split[a][b];[b]crop=iw:200:0:340,boxblur=18:3[c];[a][c]overlay=0:340" if blur else ""), f"{d}/f%03d.jpg"], check=True)
+    fr = [E.make_card(f, wworld, crop=crop) for f in sorted(glob.glob(f"{d}/f*.jpg"))]
+    seq = fr + fr[-2:0:-1]
+    E.add(fr[0], cx, cy, rot, t0)
+    E.CARDS[-1]["vid"] = lambda t, seq=seq, t0=t0: seq[int(max(0, t - t0) * fps) % len(seq)]

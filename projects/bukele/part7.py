@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 G0, G1 = 494.3, 583.4
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
-E.IMG = dict(nb=A + "bukele_portrait.jpg", hrw=A + "hrw_etat_urgence.jpg", dia=A + "diario_de_hoy.jpg")
+E.IMG = dict(nb=A + "bukele_reelection_2024.jpg", asm=A + "assemblee_salvador.jpg", hrw=A + "hrw_etat_urgence.jpg", dia=A + "diario_de_hoy.jpg")
 E.build_bg = lambda: build_bg(True)
 S = Scene(); NOTE_WD = 820
 NB, HRW, LST, DIA, NB2, REF = (4000, 3300), (1300, 1900), (2350, 2050), (3700, 1900), (1200, 3300), (2300, 3350)
@@ -42,10 +42,10 @@ LST_ITEMS = [("> ARRESTATIONS ARBITRAIRES", g(t_arb) + .5), ("> DÉTENTIONS SANS
              ("> DISPARITIONS FORCÉES", g(t_dis)), ("> DÉCÈS EN DÉTENTION", g(t_dec))]
 REF_ITEMS = [("> LIMITE DES MANDATS PRÉSIDENTIELS", g(t_ree) - .4)]
 S.UNDER = under_items(LST, 420, LST_ITEMS) + under_items(REF, 300, REF_ITEMS, dy=16)
-S.SRC = [(0, "Photo : portrait officiel de Nayib Bukele"), (g(t_der) + .3, "Image : Human Rights Watch, « El Salvador : état d'urgence »"),
+S.SRC = [(0, "Photo : rassemblement devant le Palais national, San Salvador, 2024"), (g(t_der) + .3, "Image : Human Rights Watch, « El Salvador : état d'urgence »"),
          (g(t_arb) + .2, "Selon Human Rights Watch et Amnesty International · accusations non établies judiciairement dans tous les cas"),
          (g(t_pre) + .3, "Document : El Diario de Hoy, 22 août 2022"), (g(t_pb) - .2, ""),
-         (g(t_pol), "Photo : portrait officiel de Nayib Bukele"), (g(t_juil) + .3, "Source : réforme constitutionnelle de l'Assemblée législative, juillet 2025")]
+         (g(t_pol), "Photo : Assemblée législative du Salvador"), (g(t_juil) + .3, "Source : réforme constitutionnelle de l'Assemblée législative, juillet 2025")]
 E.draw_overlays = make_overlays(S)
 
 def person(d, cx, cy, al, col):
@@ -96,11 +96,11 @@ def screen_overlays(img, t):
 E.screen_overlays = screen_overlays
 
 def build():
-    E.add(E.make_card(E.IMG["nb"], 560), *NB, -2, -1)
+    E.add(E.make_card(E.IMG["nb"], 900), *NB, -2, -1)
     E.add(E.make_card(E.IMG["hrw"], 900), *HRW, -2, g(t_org) - .3)
     E.add(E.make_paper([("SELON CES ORGANISATIONS", 30), ("", 18)] + [(x, 26) for x, _ in LST_ITEMS], NOTE_WD, 420), *LST, 1.5, g(t_arb))
     E.add(E.make_card(E.IMG["dia"], 760), *DIA, 2, g(t_pre))
-    E.add(E.make_card(E.IMG["nb"], 560), *NB2, 2, g(t_pol) - .3)
+    E.add(E.make_card(E.IMG["asm"], 820), *NB2, 2, g(t_pol) - .3)
     E.add(E.make_paper([("RÉFORME CONSTITUTIONNELLE", 30), ("", 18), ("> LIMITE DES MANDATS PRÉSIDENTIELS", 26), ("", 26), ("JUILLET 2025", 26)], NOTE_WD, 300), *REF, -1.5, g(t_juil))
     return E.make_stamp("X")
 E.build = build

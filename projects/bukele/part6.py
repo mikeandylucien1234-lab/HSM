@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 G0, G1 = 403.0, 494.3
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
-E.IMG = dict(qu=A + "bukele_quartier.webp", nb=A + "bukele_portrait.jpg")
+E.IMG = dict(qu=A + "san_salvador_rue.jpg", nb=A + "bukele_reelection_2024.jpg")
 E.build_bg = lambda: build_bg(True)
 S = Scene(); NOTE_WD = 760
 PRI, QU, ECO, NB = (2700, 2250), (1400, 3200), (2700, 3450), (4000, 3300)
@@ -36,7 +36,7 @@ ECO_ITEMS = [("> LE COMMERCE REPREND", g(t_act)), ("> DES TRANSPORTS PLUS ACCESS
              ("> DES ENTREPRISES S'INSTALLENT", g(t_ent)), ("> LE TOURISME EN PROFITE", g(t_tou))]
 S.UNDER = under_items(ECO, 380, ECO_ITEMS)
 S.SRC = [(0, ""), (g(t_off), "Source : statistiques officielles du gouvernement salvadorien"),
-         (g(t_vie) + .2, "Photo : Nayib Bukele à San Salvador"), (g(t_eco) + .3, ""), (g(t_sou) + .3, "Photo : portrait officiel de Nayib Bukele")]
+         (g(t_vie) + .2, "Photo : marché du centre de San Salvador"), (g(t_eco) + .3, ""), (g(t_sou) + .3, "Photo : rassemblement devant le Palais national, San Salvador, 2024")]
 E.draw_overlays = make_overlays(S)
 
 def chart(d, t, al):
@@ -82,7 +82,7 @@ def build():
     E.add(E.make_paper([("PRISONS SALVADORIENNES", 30), ("", 18), ("AVANT LE CECOT", 40)], 760, 240), *PRI, 0, -1)
     E.add(E.make_card(E.IMG["qu"], 760), *QU, -2, g(t_vie))
     E.add(E.make_paper([("CONSÉQUENCES ÉCONOMIQUES", 30), ("", 18)] + [(x, 26) for x, _ in ECO_ITEMS], NOTE_WD, 380), *ECO, 1.5, g(t_eco) + .2)
-    E.add(E.make_card(E.IMG["nb"], 560), *NB, -2, g(t_sou))
+    E.add(E.make_card(E.IMG["nb"], 900), *NB, -2, g(t_sou))
     return E.make_stamp("X")
 E.build = build
 

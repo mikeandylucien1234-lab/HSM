@@ -5,8 +5,9 @@ import board_engine as E
 from PIL import Image, ImageDraw
 
 A = "/home/user/HSM/projects/bukele/assets/"
-E.IMG = dict(mrs=A + "marseille.jpg", pap=A + "port_au_prince.jpg", sahel=A + "sahel.jpg",
+E.IMG = dict(mrs=A + "marseille.jpg", pap=A + "haiti_deplaces.jpg", sahel=A + "sahel_village.jpg",
              cecot=A + "cecot_aerien.jpg", nb=A + "bukele_portrait.jpg")
+sys.path.insert(0, "/home/user/HSM/projects/bukele")
 W, H = E.W, E.H
 END = 87.2
 E.DUR = END
@@ -95,8 +96,8 @@ def draw_overlays(img, t, C):
     return cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
 E.draw_overlays = draw_overlays
 
-SRC = [(0, "Photo : Marseille, vue aérienne"), (13.2, "Photo : Port-au-Prince, vue aérienne"),
-       (31.0, "Photo : paysage du Sahel"), (40.0, ""), (62.2, "Photo : CECOT, vue aérienne"),
+SRC = [(0, "Photo : Marseille, vue aérienne"), (13.2, "Photo : familles fuyant leur quartier, Port-au-Prince"),
+       (31.0, "Photo : route rurale, Afrique de l'Ouest"), (40.0, ""), (62.2, "Vidéo : transfert de détenus au CECOT, gouvernement du Salvador"),
        (70.5, ""), (76.4, "Photo : portrait officiel de Nayib Bukele")]
 
 def bug_and_source(d, t):
@@ -145,13 +146,15 @@ def build():
              ("IMAGINEZ…", "> UNE PRISON GÉANTE", 61.9)]
     for (h, l, t0), pos, rot in zip(notes, IM, (-2, 1.5, -1, 2)):
         E.add(E.make_paper([(h, 28), ("", 10), (l, 24)], 760, 190), *pos, rot, t0)
-    E.add(E.make_card(E.IMG["cecot"], 1150), *CEC, -3, 62.0)
+    common.add_video("/home/user/HSM/projects/bukele/vid_user.mp4", 520, *CEC, -3, 62.0)
     E.add(E.make_card(E.IMG["nb"], 560), *NB, 2, 76.3)
     return E.make_stamp("X")
 E.build = build
 
 import inspect
-_src = inspect.getsource(E.render).replace("(53.55, 69.25)", "()").replace("for st in (69.25,):", "for st in ():")
+sys.path.insert(0, "/home/user/HSM/projects/bukele")
+import common
+_src = E._RENDER_SRC.replace("(53.55, 69.25)", "()").replace("for st in (69.25,):", "for st in ():").replace('im = cd["img"]', 'im = cd["vid"](t) if "vid" in cd else cd["img"]')
 _src = _src.replace("if t > 53.55:", "if False:").replace("if 53.55 < t < 53.75:", "if False:")
 exec(_src, E.__dict__)
 
