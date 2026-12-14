@@ -1,7 +1,7 @@
 # Publication YouTube : GRAIN DE SABLE / Bukele
 
 ## VIDÉO LONGUE (BUKELE_documentaire_complet.mp4, 16:28)
-**Titre :** Bukele : l'homme qui a vidé les rues des gangs… à quel prix ?
+**Titre :** Bukele a fait disparaître les gangs : demain Haïti, l'Afrique, la France ?
 **Miniature :** short/thumb.png (« QUI EST VRAIMENT NAYIB BUKELE ? »)
 **Description :**
 Le Salvador était le pays le plus meurtrier au monde. En quelques années, Nayib Bukele l'a transformé en l'un des plus sûrs d'Amérique. 80 000 arrestations, une méga-prison de 40 000 places, des homicides en chute de 98 %. Miracle ou dérive autoritaire ?
@@ -32,7 +32,7 @@ Sources : images citées à l'écran (agences, presse, Wikimedia Commons), carte
 
 ## SHORT (short/SHORT_bukele.mp4, 1080x1920, 63 s)
 Attention : au-delà de 60 s, YouTube l'accepte comme Short (limite de 3 min).
-**Titre :** Il a fait disparaître les gangs… Et chez vous ? #shorts
+**Titre :** Haïti, Afrique, France : et si on faisait comme Bukele ? #shorts
 **Description :**
 Haïti, Mali, Burkina Faso, France : et si la solution venait du Salvador ? Nayib Bukele a fait chuter les homicides de 98 %… mais à quel prix ?
 🎬 Le documentaire complet est sur la chaîne : [lien de la vidéo longue]
