@@ -3,7 +3,7 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 249.5, 340.7
+G0, G1 = 243.66, 334.86
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(nb=A + "bukele_campagne_2019.jpg", crs=A + "crs_rapport.jpg", pol=A + "police_operation.jpg",

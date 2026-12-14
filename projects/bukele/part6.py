@@ -3,7 +3,7 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 403.0, 494.3
+G0, G1 = 397.16, 488.46
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(qu=A + "san_salvador_rue.jpg", nb=A + "bukele_reelection_2024.jpg")
@@ -11,13 +11,13 @@ E.build_bg = lambda: build_bg(True)
 S = Scene(); NOTE_WD = 760
 PRI, QU, ECO, NB = (2700, 2250), (1400, 3200), (2700, 3450), (4000, 3300)
 
-t_q = G("Mais alors,", after=400); t_chif = G("C'est ici que les chiffres"); t_off = G("Selon les statistiques officielles")
-YRS = [("2015", 106, G("En 2015", after=410)), ("2019", 30, G("En 2019", after=410)), ("2022", 7.8, G("En 2022", after=410)),
-       ("2023", 2.4, G("En 2023", after=410)), ("2024", 1.9, G("En 2024", after=410)), ("2025", 1.3, G("soit un taux officiel"))]
+t_q = G("Mais alors,", after=394.16); t_chif = G("C'est ici que les chiffres"); t_off = G("Selon les statistiques officielles")
+YRS = [("2015", 106, G("En 2015", after=404.16)), ("2019", 30, G("En 2019", after=404.16)), ("2022", 7.8, G("En 2022", after=404.16)),
+       ("2023", 2.4, G("En 2023", after=404.16)), ("2024", 1.9, G("En 2024", after=404.16)), ("2025", 1.3, G("soit un taux officiel"))]
 t_82 = G("les autorités ont annoncé", word="82"); t_chute = G("C'est une chute"); t_vie = G("Dans la vie quotidienne")
 t_hab = G("Des habitants qui évitaient"); t_com = G("Des commerçants peuvent"); t_fam = G("Des familles ont retrouvé")
 t_eco = G("Et cette transformation"); t_act = G("les activités commerciales"); t_tr = G("Les transports"); t_ent = G("Les entreprises peuvent")
-t_tou = G("Le tourisme"); t_img = G("Le Salvador,", after=480); t_sou = G("Ces résultats expliquent")
+t_tou = G("Le tourisme"); t_img = G("Le Salvador,", after=474.16); t_sou = G("Ces résultats expliquent")
 
 E.K = [(0, PRI[0], PRI[1], .7, 0), (g(t_vie) - .4, PRI[0], PRI[1], .78, 0),
        (g(t_vie) + .2, QU[0], QU[1], .95, -1), (g(t_eco) - .3, QU[0] + 40, QU[1], 1.15, -1),

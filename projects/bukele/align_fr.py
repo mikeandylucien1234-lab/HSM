@@ -4,7 +4,7 @@ pauses with dynamic programming so that every stretch of speech has a steady syl
 Writes align.json: list of {line, phrase, start, end} in GLOBAL time (vo1 + vo2 + vo3)."""
 import re, json, math
 
-DUR = {"vo1": 221.152625, "vo2": 283.6375, "vo3": 240.666063}
+DUR = {"vo1": 221.152625, "vo2": 277.797563, "vo3": 240.666063}
 OFFS = {"vo1": 0.0, "vo2": DUR["vo1"], "vo3": DUR["vo1"] + DUR["vo2"]}
 LAST_LINE = 98
 NUM = {"1980": 6, "1992": 6, "2015": 4, "106": 2, "100": 1, "000": 1, "24": 3, "1981": 6, "2019": 4,

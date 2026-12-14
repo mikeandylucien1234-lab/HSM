@@ -3,7 +3,7 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 682.6, 745.46
+G0, G1 = 676.76, 739.62
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(pap=A + "port_au_prince.jpg", sah=A + "sahel.jpg")
@@ -16,7 +16,7 @@ t_q1 = G("Car comment arrêter"); t_q2 = G("Comment protéger"); t_q3 = G("Et co
 t_need = G("Haïti aurait donc"); t_jus = G("d'une justice"); t_fro = G("de frontières"); t_ins = G("d'institutions solides")
 t_fin = G("d'institutions solides", word="financement"); t_mod = G("Le modèle Bukele pourrait"); t_coo = G("notamment la coordination")
 t_rep = G("notamment la coordination", word="reprise"); t_cop = G("Mais copier simplement")
-t_afr = G("Passons maintenant"); t_ml = G("Au Mali et au Burkina Faso,", after=720); t_dif = G("la situation sécuritaire est différente")
+t_afr = G("Passons maintenant"); t_ml = G("Au Mali et au Burkina Faso,", after=714.16); t_dif = G("la situation sécuritaire est différente")
 t_ins2 = G("Ces deux pays du Sahel"); t_ter = G("à des conflits territoriaux"); t_str = G("Certaines organisations armées")
 t_pre = G("d'une présence territoriale"); t_rev = G("d'une présence territoriale", word="revendications")
 

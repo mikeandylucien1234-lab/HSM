@@ -3,10 +3,10 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 745.46, 859.05
+G0, G1 = 739.62, 853.21
 def g(a): return a - G0
 _G = G
-def G(prefix, after=745.0, word=None): return _G(prefix, after=max(after, 745.0), word=word)
+def G(prefix, after=739.16, word=None): return _G(prefix, after=max(after, 739.16), word=word)
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(sah=A + "sahel.jpg", car=A + "sahel_carte.jpg", sol=A + "sahel_soldats.jpg", mc=A + "marseille_cite.jpg",
              sen=A + "senat_rapport.jpg", mp=A + "marseille_police.jpg", tri=A + "tribunal_france.jpg", sai=A + "saisie_drogue.jpg")
@@ -17,8 +17,8 @@ FR = LL(2.5, 46.5); MRS = LL(5.37, 43.3)
 MC, SEN, MP, TRI, SAI, FRN = (1150, 750), (2150, 700), (1150, 1550), (2200, 1500), (900, 3300), (900, 2450)
 
 t_imp = G("Elles peuvent s'implanter"); t_axe = G("contrôler des axes"); t_inf = G("contrôler des axes", word="influence")
-t_dif = G("C'est une différence essentielle"); t_sv = G("Au Salvador,", after=750); t_sv2 = G("la stratégie de Bukele visait")
-t_sah = G("Au Sahel,", after=760); t_vas = G("les défis sont plus vastes"); t_mil = G("Les opérations militaires seules")
+t_dif = G("C'est une différence essentielle"); t_sv = G("Au Salvador,", after=744.16); t_sv2 = G("la stratégie de Bukele visait")
+t_sah = G("Au Sahel,", after=754.16); t_vas = G("les défis sont plus vastes"); t_mil = G("Les opérations militaires seules")
 t_pro = G("Il faut aussi protéger"); t_ser = G("restaurer les services publics"); t_con = G("renforcer la confiance")
 t_sol = G("renforcer la confiance", word="trouver")
 t_pri = G("Une prison géante"); t_pau = G("Une prison géante", word="pauvreté"); t_abs = G("à l'absence de services")
@@ -27,7 +27,7 @@ t_mod = G("Le modèle salvadorien peut"); t_uni = G("mais il ne constitue pas")
 t_fra = G("Et qu'en est-il de la France"); t_mrs = G("À Marseille,"); t_tra = G("le trafic de drogue et les règlements")
 t_reg = G("le trafic de drogue et les règlements", word="règlements")
 t_sen = G("Le Sénat français"); t_49 = G("Le Sénat français", word="49")
-t_qua = G("Dans certains quartiers,", after=800); t_pre = G("les réseaux criminels exercent")
+t_qua = G("Dans certains quartiers,", after=794.16); t_pre = G("les réseaux criminels exercent")
 t_eco = G("les réseaux criminels exercent", word="contrôler")
 t_rap = G("La situation peut rappeler"); t_pas = G("Mais la France n'est pas")
 t_ins = G("Elle possède des institutions"); t_pol = G("une police nationale"); t_ren = G("des services de renseignement")

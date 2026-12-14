@@ -3,10 +3,10 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 859.05, 993.76
+G0, G1 = 853.21, 987.92
 def g(a): return a - G0
 _G = G
-def G(prefix, after=859.0, word=None): return _G(prefix, after=max(after, 859.0), word=word)
+def G(prefix, after=853.16, word=None): return _G(prefix, after=max(after, 853.16), word=word)
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(onu=A + "bukele_onu.jpg", man=A + "manifestation_familles.jpg", tat=A + "tatouages_gang.jpg",
              gra=A + "graffiti_gang.jpg", bar=A + "haiti_barricade.jpg", pol=A + "bukele_police_armee.jpg")

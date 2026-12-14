@@ -3,7 +3,7 @@ import sys, math, numpy as np, cv2
 from common import *
 from PIL import Image, ImageDraw
 
-G0, G1 = 583.4, 682.6
+G0, G1 = 577.56, 676.76
 def g(a): return a - G0
 E.DUR = G1 - G0; E.FADEIN = False
 E.IMG = dict(pap=A + "port_au_prince.jpg")
@@ -14,11 +14,11 @@ HT, SV, ML, FR = LL(-72.5, 18.9), LL(-88.9, 13.7), LL(-2, 17), LL(2.3, 46.5)
 PAP = (2350, 2350)
 
 t_q = G("Cela soulève"); t_peut = G("Peut-on obtenir"); t_cont = G("C'est précisément ce qui rend")
-t_un = G("D'un côté"); t_aut = G("De l'autre"); t_main = G("Et maintenant,", after=600); t_aill = G("est-ce que ce modèle pourrait")
-t_hai = G("Commençons par Haïti"); t_pap = G("À Port-au-Prince", after=600); t_att = G("Ils s'attaquent")
+t_un = G("D'un côté"); t_aut = G("De l'autre"); t_main = G("Et maintenant,", after=594.16); t_aill = G("est-ce que ce modèle pourrait")
+t_hai = G("Commençons par Haïti"); t_pap = G("À Port-au-Prince", after=594.16); t_att = G("Ils s'attaquent")
 t_rou = G("Des routes stratégiques"); t_qua = G("Des quartiers entiers deviennent"); t_fam = G("Des familles sont déplacées")
 t_onu = G("Selon des estimations"); t_85 = G("les gangs contrôlaient", word="85"); t_cpx = G("La situation est donc")
-t_dif = G("Mais il existe une différence"); t_sv = G("Au Salvador,", after=650); t_ht = G("En Haïti,", after=650)
+t_dif = G("Mais il existe une différence"); t_sv = G("Au Salvador,", after=644.16); t_ht = G("En Haïti,", after=644.16)
 t_poli = G("La police manque"); t_res = G("les ressources sont limitées"); t_ad = G("Autrement dit"); t_dab = G("Il faut d'abord permettre")
 
 E.K = [(0, REF[0], REF[1], 1.12, 1), (g(t_main) - .5, REF[0], REF[1], 1.15, 1),
