@@ -75,8 +75,8 @@ YC = 760  # vertical center of the content area
 
 def cam(t):
     # (lon, lat, zoom)
-    K = [(0, -40, 30, .42), (t_par, -40, 30, .45), (t_mais + .2, -80, 18, 1.0), (t_2015 - .3, -88.9, 13.8, 2.6),
-         (t_2015, -88.9, 13.8, 2.6), (t_mod - .4, -88.9, 13.8, 2.6), (t_mod + .3, -40, 30, .45), (DUR, -40, 30, .5)]
+    K = [(0, -33, 30, .55), (t_par, -33, 30, .57), (t_mais + .2, -80, 18, 1.0), (t_2015 - .3, -88.9, 13.8, 2.6),
+         (t_2015, -88.9, 13.8, 2.6), (t_mod - .4, -88.9, 13.8, 2.6), (t_mod + .3, -33, 30, .55), (DUR, -33, 30, .58)]
     for (a, x0, y0, z0), (b, x1, y1, z1) in zip(K, K[1:]):
         if a <= t <= b:
             u = ease((t - a) / max(b - a, 1e-3)) if b - a < 4 else (t - a) / (b - a)
@@ -97,9 +97,15 @@ def background(t):
     fr = cv2.warpAffine(MAP, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(30, 34, 24))
     for nm, a, b in FILLS:
         if a <= t < b:
-            al = ss((t - a) / .35) * (1 - ss((t - b + .3) / .3)) * .75
+            al = ss((t - a) / .35) * (1 - ss((t - b + .3) / .3)) * .9
             m = cv2.warpAffine(MASKS[nm], M, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32)[..., None] / 255 * al
-            fr = fr * (1 - m) + np.array([45, 49, 208], np.float32) * m
+            col = [215, 120, 30] if nm == "Burkina Faso" else [45, 49, 208]
+            fr = fr * (1 - m) + np.array(col, np.float32) * m
+            if nm in ("Mali", "Burkina Faso"):
+                mk = (m[..., 0] > .45 * al).astype(np.uint8)
+                cs, _ = cv2.findContours(mk, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+                ov = fr.copy(); cv2.drawContours(ov, cs, -1, (40, 40, 235), 6, cv2.LINE_AA)
+                fr = fr * (1 - al) + ov * al
     return fr
 
 # ---------- cards ----------
@@ -236,10 +242,13 @@ def frame(t):
     # S1 countries
     if t < t_mais + .6:
         out = ss((t - t_mais - .1) / .4)
-        for nm, t0, card, (px, py) in (("Haiti", t_hai, "bar", (260, 470)), ("Mali", t_mal, "sol", (800, 1040)), ("Burkina Faso", t_bur, "bur", (300, 1060)), ("France", t_fra, "mrs", (790, 440))):
+        for nm, t0, card, (px, py) in (("Haiti", t_hai, "bar", (260, 400)), ("Mali", t_mal, "sol", (280, 1130)), ("Burkina Faso", t_bur, "bur", (800, 1150)), ("France", t_fra, "mrs", (800, 330))):
+            if t >= t0 + .1 and t < t_mais + .3:
+                q = to_scr(*CENT[nm], t); u = ease((t - t0 - .1) / .4)
+                ImageDraw.Draw(pil, "RGBA").line([(px, py), (px + (q[0] - px) * u, py + (q[1] - py) * u)], fill=RED + (230,), width=4)
             if t >= t0: paste_card(pil, CARD[card], px, py, (-4 if px < 500 else 4), t, t0 + .1, t_mais)
         d = ImageDraw.Draw(pil, "RGBA")
-        for nm, t0, lab, off in (("Haiti", t_hai, "HAÏTI", (-160, 40)), ("Mali", t_mal, "MALI", (-150, -70)), ("Burkina Faso", t_bur, "BURKINA FASO", (-120, 60)), ("France", t_fra, "FRANCE", (-230, 10))):
+        for nm, t0, lab, off in (("Haiti", t_hai, "HAÏTI", (-60, -110)), ("Mali", t_mal, "MALI", (-200, -110)), ("Burkina Faso", t_bur, "BURKINA FASO", (-420, -20)), ("France", t_fra, "FRANCE", (-280, 0))):
             if t >= t0 and t < t_mais: tag(d, to_scr(*CENT[nm], t), lab, t, t0, off)
         if t_par < t < t_mais: centered(d, 260, "GANGS · GROUPES ARMÉS", font(SANS, 70), RED + (int(255 * ss((t - t_par) / .3)),), 5)
     # S2 salvador + question
