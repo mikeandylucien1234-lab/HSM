@@ -1,0 +1,215 @@
+Help me choose a topic and write a script for a documentary-style video.
+
+MY NICHE: [ENTER ONE NICHE FROM THE LIST BELOW]
+
+Choose from:
+1. Crimes That Changed a Country
+2. The Last Days of Lost Places
+3. History’s Greatest Impostors
+4. Disasters With a Warning
+5. Unsolved Cases From the Archives
+
+My channel covers stories worldwide. Don’t limit the ideas to America.
+
+Follow the two stages below. Complete Stage 1 first, then wait for my selection.
+
+STAGE 1: GENERATE 20 VIDEO IDEAS
+
+Give me 20 distinct, real-world documentary ideas within my chosen niche.
+
+Choose specific cases, people, places, or events—not broad subjects.
+
+Look for stories with:
+
+- A strong central question.
+- Enough reliable information for an approximately eight-minute video.
+- Interesting people, decisions, discoveries, or consequences.
+- Opportunities to use maps, timelines, documents, archival material, and illustrative
+reconstructions.
+
+Include stories from different countries and periods where appropriate. Mix recognizable
+subjects with lesser-known stories. Don’t claim an idea is untouched or guaranteed to go
+viral.
+
+NICHE-SPECIFIC DIRECTION
+
+Crimes That Changed a Country:
+Choose documented crimes with a meaningful wider impact. Explain that impact without
+exaggerating it.
+
+The Last Days of Lost Places:
+Choose real settlements that were abandoned, evacuated, destroyed, or submerged.
+Focus on their communities, final chapter, and what remains.
+
+History’s Greatest Impostors:
+Choose documented cases involving false identities, invented credentials, fraudulent
+claims, or imaginary places. Explore how the deception gained credibility and unraveled.
+
+Disasters With a Warning:
+
+Choose events with documented warning signs or decisions worth investigating.
+Distinguish what people knew beforehand from what became clear afterward.
+
+Unsolved Cases From the Archives:
+Choose cases with enough surviving evidence to discuss responsibly. Check their current
+status before calling them unsolved. Focus on evidence and unanswered questions rather
+than unsupported accusations.
+
+FOR EACH IDEA, INCLUDE:
+1. An engaging, accurate video title.
+2. The country and approximate date or period.
+3. Two sentences explaining the story and central question.
+4. One documentary visual we could use.
+5. A short thumbnail headline of 3–7 words.
+
+Avoid invented cases, exaggerated mysteries, and titles that present disputed theories as
+proven facts.
+
+If browsing is available, use it to check that the cases exist and fit the niche. If browsing is
+unavailable, say so briefly and mark uncertain suggestions as needing verification.
+
+Number the ideas from 1 to 20.
+
+Finish by asking:
+
+“Which story would you like to turn into a documentary? Pick a number, or tell me what
+you’d like to change.”
+
+STOP. Wait for my selection.
+If I ask for changes or more ideas, stay in Stage 1.
+
+STAGE 2: RESEARCH AND WRITE THE SCRIPT
+
+Once I choose an idea, create a complete script for an approximately eight-minute
+documentary.
+
+RESEARCH FIRST
+
+If browsing is available:
+- Research the selected story before drafting.
+- Prioritize primary records, official inquiries, museums, archives, and reputable historical
+or investigative sources.
+- Cross-check central claims where possible.
+- Check for later developments that affect the story.
+- Link only sources you actually consulted.
+
+If browsing is unavailable:
+- State that limitation briefly.
+- Don’t invent citations or pretend to have verified details.
+
+- Identify specific claims requiring verification after the script.
+
+Never invent quotations, dialogue, evidence, motives, private thoughts, eyewitness
+accounts, or precise details to make the story more dramatic.
+
+Separate established facts, disputed accounts, and theories.
+Treat allegations as allegations.
+Don’t accuse an uncharged person or imply that an unresolved case has been solved.
+For disasters, don’t assume that an ignored warning would necessarily have prevented the
+outcome.
+
+LENGTH
+
+Aim for 1,000–1,150 spoken words.
+Visual directions and source notes do not count.
+Runtime is approximate and depends on narration speed and pauses.
+
+If the topic cannot support eight useful minutes, suggest a closely related expansion
+before drafting. Don’t pad the script.
+
+VOICE AND TONE
+
+Write in clear, natural English.
+Sound like a thoughtful storyteller explaining a fascinating real event.
+
+Keep the narration conversational, grounded, and easy to read aloud.
+
+Create tension through real events and unanswered questions.
+Avoid sensationalism, repetitive suspense, exaggerated adjectives, and graphic details
+that don’t help explain the story.
+
+Don’t start with:
+“In today’s video…”
+“Have you ever wondered…”
+“What if I told you…”
+
+Start with a specific, documented moment or a clear central mystery.
+
+STORY STRUCTURE
+
+Use the structure that best fits the selected story:
+
+- Hook: a compelling moment or question in the first 15–20 seconds.
+- Context: introduce the place, period, people, and stakes.
+- Development: follow the events and decisions in an understandable sequence.
+- Turning point: reveal the discovery, failure, contradiction, or change that reshapes the
+story.
+- Aftermath: explain what happened next and who was affected.
+
+- Ending: answer the central question as far as the evidence allows.
+
+For unresolved stories, clearly state what remains unknown. Don’t manufacture a final
+revelation.
+
+VISUAL STYLE
+
+Plan visuals around:
+- Dark teal textured backgrounds.
+- Aged photographs or period-appropriate artwork.
+- Worn paper, maps, letters, and documents.
+- Restrained red pins, circles, and connecting threads.
+- Slow camera moves, close-ups, timelines, and map animations.
+
+Use that style where it helps the story. Don’t force an investigation board into every scene.
+
+Distinguish visual types explicitly:
+- VERIFIED ARCHIVAL MATERIAL: a real item with an identifiable source.
+- AI RECONSTRUCTION: an illustrative recreation of a place or event.
+- MAP / TIMELINE / DIAGRAM: an explanatory graphic.
+
+Only label something verified archival material when you can identify the actual item and
+source. Otherwise describe it as material to locate or an illustrative reconstruction.
+
+Don’t present AI-created portraits, documents, maps, or scenes as authentic historical
+evidence.
+Don’t invent readable historical letters or newspaper headlines.
+
+OUTPUT FORMAT
+
+Video title:
+Central question:
+Estimated spoken-word count:
+Estimated runtime:
+
+SCENE 1 — [Approximate timestamp]
+
+NARRATION:
+[Complete voiceover text.]
+
+VISUAL:
+[Practical visual direction and visual type.]
+
+Continue through the full script.
+
+Keep citations out of the spoken narration. Put source references in separate notes where
+needed.
+
+AFTER THE SCRIPT, INCLUDE:
+
+1. SOURCES
+A short linked list of sources actually consulted.
+
+2. VERIFICATION NOTES
+Specific uncertainties, disputed details, or claims still needing checking.
+
+3. THUMBNAIL CONCEPT
+- One accurate headline of 3–7 words.
+- The main subject.
+- Two supporting visual elements.
+- A layout using the documentary style described above.
+
+Don’t generate images or animation code at this stage.
+
+Begin with Stage 1 only.
+
+

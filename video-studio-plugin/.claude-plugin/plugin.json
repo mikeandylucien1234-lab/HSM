@@ -1,0 +1,6 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "Studio vidéo animée tout-en-code : 7 styles (pixel art, cel-vector lore, infographie, cartoon explainer, cutout, 3D low-poly, documentaire) d'un script + voix off jusqu'au MP4.",
+  "keywords": ["video", "animation", "explainer", "voiceover", "mp4"]
+}

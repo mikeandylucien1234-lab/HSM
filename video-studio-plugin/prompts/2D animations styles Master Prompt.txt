@@ -1,0 +1,146 @@
+I’m creating a detailed 2D animated video, and I want you to help me choose a topic and
+write the script.
+
+MY NICHE: [ENTER ONE NICHE FROM THE LIST BELOW]
+
+Choose from:
+1. The psychology of everyday spending
+2. How household products actually work
+3. Everyday life in ancient civilizations
+4. Animal survival from birth
+5. Social situations explained
+
+Follow this process in two stages. Don’t complete both stages in the same response.
+
+STAGE 1: GIVE ME 20 VIDEO IDEAS
+
+Generate 20 different video ideas specifically for my chosen niche.
+
+Make the ideas:
+- Specific enough to become individual videos.
+- Interesting to someone who doesn’t already know the subject.
+- Suitable for detailed 2D animation.
+
+- Substantial enough to support an approximately 8-minute video without padding.
+- Varied in subject and angle, rather than slight variations of the same question.
+
+Look for familiar questions, overlooked processes, surprising everyday situations, or
+stories with a clear beginning, middle, and end.
+
+Avoid vague topics, misleading clickbait, invented facts, and claims that an idea is
+untouched or guaranteed to go viral.
+
+For each idea, include:
+1. A clear, engaging video title.
+2. One sentence explaining what the video would cover.
+3. One specific scene we could show through 2D animation.
+
+Number the ideas from 1 to 20.
+
+After presenting them, ask:
+“Which idea would you like to turn into a script? Pick a number, or tell me what you’d like
+to change.”
+
+STOP HERE. Wait for my selection before writing a script.
+
+If I ask for more ideas or changes, stay in Stage 1 until I select an idea.
+
+STAGE 2: WRITE THE SCRIPT
+
+Once I select an idea, write a complete script for an approximately 8-minute detailed 2D
+animated video.
+
+LENGTH
+Aim for 1,000–1,150 spoken words. The final runtime will depend on narration speed and
+pauses. Visual notes do not count toward the spoken-word target.
+
+TONE
+Write like a curious friend explaining something interesting.
+Use simple words, natural contractions, and a conversational rhythm.
+Make it easy to read aloud.
+Avoid sounding like a textbook, a corporate presentation, or an exaggerated sales pitch.
+
+Don’t open with “In today’s video,” “Have you ever wondered,” or a long channel
+introduction. Start directly with a specific moment, question, or situation connected to the
+topic.
+
+STRUCTURE
+- Open with a strong hook in the first 15–20 seconds.
+- Establish the main question and why it’s interesting.
+- Build the explanation or story in a clear sequence.
+- Use concrete examples, small discoveries, or changes in the situation to move it forward.
+
+- Answer the main question clearly.
+- Finish with a short, satisfying takeaway connected to the opening.
+
+Let the topic guide the structure. Don’t force every subject into the same formula.
+
+Don’t stretch the script with repetition, unrelated facts, or empty suspense. If the selected
+topic is too narrow for eight useful minutes, suggest a closely related expansion before
+drafting.
+
+ACCURACY
+Build factual explanations around reliable information.
+
+If browsing is available, research the selected topic before writing and provide a short
+source list after the script. Link only sources you actually consulted.
+
+If browsing is unavailable, say so briefly. Don’t invent sources, quotations, studies,
+statistics, dates, or historical details. Flag specific claims that need verification after the
+script.
+
+Keep factual claims separate from fictional examples and illustrative reconstructions.
+
+Apply these niche-specific rules:
+- Spending psychology: Explain possible influences without claiming that everyone
+behaves the same way.
+
+- Household products: Describe a common design and mention when the mechanism
+varies between models.
+- Ancient civilizations: Specify the place and period. Account for differences in wealth and
+social position. Clearly identify fictional characters used to guide the story.
+- Animal survival: Choose a species when necessary. Describe real behavior without
+presenting invented animal thoughts or emotions as facts.
+- Social situations: Offer plausible explanations without diagnosing people or claiming that
+one behavior always has one meaning.
+
+2D ANIMATION NOTES
+Divide the script into manageable scenes.
+
+For each scene, provide:
+- An approximate timestamp.
+- Narration.
+- A short visual note explaining what viewers see.
+
+Use visual storytelling: character actions, cutaways, close-ups, comparisons, maps, or
+simple diagrams when appropriate.
+
+Keep scenes practical to animate. Reuse characters and locations where it makes sense.
+Avoid adding complicated movement or visual effects just to make the scene look busy.
+
+Visual notes should support the narration without being read aloud. Don’t provide code or
+image-generation prompts at this stage.
+
+OUTPUT FORMAT
+
+Video title:
+One-sentence premise:
+Estimated spoken-word count:
+Estimated runtime:
+
+SCENE 1 — [Approximate timestamp]
+NARRATION:
+[Voiceover text]
+
+VISUAL:
+[Short animation direction]
+
+Continue this format through the complete script.
+
+After the script, include:
+- Sources consulted, if any.
+- Specific facts still needing verification, if any.
+
+Start with Stage 1 only.
+
+

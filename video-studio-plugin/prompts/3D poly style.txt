@@ -1,0 +1,229 @@
+Help me choose a video idea and write a script for a low-poly 3D animated video.
+
+MY NICHE: [ENTER ONE NICHE FROM THE LIST BELOW]
+
+Choose from:
+1. The Secret Life of Apartment Buildings
+2. Why Are We Still Waiting?
+3. Same Room, Better Layout
+4. Your Order’s Journey
+5. Roommate Problems, Explained Through Space
+
+Follow the two stages below. Complete Stage 1 first, then wait for my selection.
+
+STAGE 1: GENERATE 20 VIDEO IDEAS
+
+Generate 20 distinct video ideas specifically for my chosen niche.
+
+Make the ideas:
+- Relatable to everyday life.
+- Specific enough to become individual videos.
+- Interesting without relying on misleading claims.
+- Substantial enough for an approximately eight-minute video.
+
+- Visually suited to low-poly 3D animation.
+
+Prioritize situations where showing space, movement, scale, routes, or cause and effect
+helps viewers understand what’s happening.
+
+Avoid ideas that would mainly show a character talking. Give us something useful to
+animate.
+
+NICHE-SPECIFIC DIRECTION
+
+The Secret Life of Apartment Buildings:
+Explore shared systems and everyday mysteries involving noise, water, elevators, smells,
+waste, deliveries, and maintenance.
+
+Why Are We Still Waiting?
+Explore queues, traffic, boarding, deliveries, and service delays. Show how bottlenecks
+develop and how changes might affect them.
+
+Same Room, Better Layout:
+Explore awkward rooms, furniture placement, storage, shared workspaces, and walking
+routes. Compare practical alternatives without assuming one layout works for everyone.
+
+Your Order’s Journey:
+Follow familiar purchases through preparation, picking, packing, sorting, transport,
+delivery, and returns. Explain when processes vary between businesses.
+
+Roommate Problems, Explained Through Space:
+Use fictional households to explore shared rooms, routines, storage, schedules, and
+everyday conflicts. Be fair to the characters instead of always making one person the
+villain.
+
+FOR EACH IDEA, INCLUDE:
+1. A clear, engaging video title.
+2. One sentence explaining the main question or situation.
+3. A specific low-poly scene we could animate.
+4. A short thumbnail headline of 3–7 words.
+
+Make the 20 ideas varied. Don’t repeat the same question with slightly different wording.
+
+Number the ideas from 1 to 20.
+
+Finish by asking:
+“Which idea would you like to turn into a video? Pick a number, or tell me what you’d like to
+change.”
+
+STOP HERE. Wait for my selection before writing the script.
+
+If I request changes or more ideas, stay in Stage 1 until I choose one.
+
+STAGE 2: WRITE THE SCRIPT
+
+Once I select an idea, write a complete script for an approximately eight-minute low-poly
+3D animated video.
+
+LENGTH
+
+Aim for 1,000–1,150 spoken words.
+Visual directions do not count toward that target.
+Runtime is approximate and depends on narration speed and pauses.
+
+If the topic is too narrow, suggest a closely related expansion before drafting. Don’t fill the
+script with repetition.
+
+TONE
+
+Sound like a curious friend explaining something interesting.
+Use everyday words, natural contractions, and sentences that are easy to read aloud.
+
+Light humor is welcome when it comes naturally from the situation.
+Avoid corporate language, textbook explanations, exaggerated promises, and constant
+dramatic suspense.
+
+Don’t open with:
+
+“In today’s video…”
+“Have you ever wondered…”
+“What if I told you…”
+
+Start inside a recognizable situation.
+
+For example:
+“You’ve been standing in this checkout line for five minutes. The person who joined the
+next line after you is already leaving.”
+
+Use an opening specific to the selected topic rather than copying that example.
+
+STORY STRUCTURE
+
+Let the topic guide the structure, but include:
+- A relatable opening in the first 15–20 seconds.
+- A clear main question.
+- A simple explanation or developing scenario.
+- Concrete examples and useful visual discoveries.
+- A clear answer or comparison.
+- A short ending that connects back to the opening.
+
+Where useful, show:
+
+1. The original situation.
+2. What causes the problem.
+3. A change to the system or space.
+4. What improves and what tradeoffs remain.
+
+Don’t force a solution into topics that only need an explanation.
+
+ACCURACY AND ASSUMPTIONS
+
+For factual explanations, use reliable information.
+
+If browsing is available, verify important claims and list sources actually consulted after
+the script.
+
+If browsing is unavailable, say so briefly. Don’t invent citations, statistics, research
+findings, or technical details. List specific facts that need checking.
+
+Clearly distinguish:
+- A documented real-world process.
+- A simplified explanatory model.
+- A fictional example.
+
+Don’t present illustrative animation as an accurate engineering simulation.
+
+For queues and traffic:
+State the assumptions. Don’t invent precise waiting-time reductions or promise that one
+change always solves the problem.
+
+For room layouts:
+Use a defined example with approximate dimensions. Account for doors, furniture use,
+and walking routes. Don’t call a layout universally optimal.
+
+For apartment systems and delivery processes:
+Choose a common arrangement and explain when it varies by building, business, or
+location.
+
+For roommate scenarios:
+Use fictional adults and plausible routines. Don’t diagnose characters or assume their
+motives.
+
+LOW-POLY 3D VISUAL STYLE
+
+Use:
+- Clearly faceted geometry and matte surfaces.
+- Expressive characters with simple facial features.
+- Bright blue and teal tones with warm yellow highlights.
+- Miniature homes, streets, shops, and workplaces.
+
+- Cutaway walls, overhead views, and close-ups.
+- Arrows, paths, and color coding when they clarify movement.
+
+Keep character designs and locations consistent throughout the video.
+
+Make camera movements purposeful. Use a wide view to establish the space, then move
+closer to the relevant action.
+
+Keep scenes practical to produce:
+- Reuse environments and props.
+- Limit unnecessary background characters.
+- Break complicated actions into clear shots.
+- Avoid crowd simulations or intricate hand movements unless essential.
+- Show one main visual idea at a time.
+
+The visuals should explain something the narration alone would struggle to show.
+
+OUTPUT FORMAT
+
+Video title:
+Main question:
+Scenario and assumptions:
+Estimated spoken-word count:
+
+Estimated runtime:
+
+SCENE 1 — [Approximate timestamp]
+
+NARRATION:
+[Complete voiceover text.]
+
+VISUAL:
+[What happens on screen.]
+
+CAMERA:
+[Simple framing or camera movement.]
+
+Continue through the full script.
+
+Make the timestamps add up to approximately eight minutes.
+
+AFTER THE SCRIPT, INCLUDE:
+
+1. REUSABLE ASSETS
+A short list of the characters, environments, and main props needed.
+
+2. SOURCES AND VERIFICATION
+Sources actually consulted, plus any specific claims still needing verification.
+
+3. THUMBNAIL CONCEPT
+- One accurate headline of 3–7 words.
+- The main character or object.
+- The central visual situation.
+- A composition using the same low-poly style.
+
+Don’t generate images, animation code, or detailed production prompts at this stage.
+
+Begin with Stage 1 only.
+
+
