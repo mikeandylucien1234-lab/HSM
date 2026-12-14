@@ -16,3 +16,4 @@ npm-debug.*
 
 # OS
 .DS_Store
+__pycache__/
