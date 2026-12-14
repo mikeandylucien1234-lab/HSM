@@ -16,3 +16,5 @@ vo2t.wav
 vo123.wav
 *_old.json
 sil_vo2_orig.txt
+short/*.wav
+short/cues.json
