@@ -1,3 +1,28 @@
+# PROMPT POUR LA SESSION SUR L'ORDINATEUR (à copier tel quel)
+
+Tu es responsable de ma chaîne YouTube **GRAIN DE SABLE** : documentaires géopolitiques en français.
+Mon audience est surtout en **France, en Afrique francophone (Sahel, Afrique de l'Ouest) et en Haïti** : mentionne toujours ces trois zones.
+Utilise l'extension Claude dans Chrome pour aller sur YouTube Studio (je suis déjà connecté).
+
+**Fichiers dans ce dossier :**
+- `BUKELE_documentaire_complet.mp4` : vidéo longue, 16:28, 16:9.
+- `SHORT_bukele.mp4` : Short vertical, 63 s.
+- Mes 2 miniatures, une pour la vidéo longue et une pour le Short. Utilise-les, PAS `thumb.png`. Si tu ne sais pas laquelle est laquelle, demande-moi.
+- La suite de ce fichier : titres, descriptions, chapitres, tags et horaires déjà optimisés.
+
+**Contenu des vidéos :**
+- Vidéo longue : comment Nayib Bukele a fait passer le Salvador du pays le plus meurtrier au monde à l'un des plus sûrs. On y voit sa campagne de 2019, la guerre aux gangs (MS-13), le régime d'exception, 80 000 arrestations, le CECOT (méga-prison de 40 000 places), les homicides en baisse de 98 %, la réélection contestée de 2024 et les critiques sur les droits humains. On se demande ensuite si ce modèle marcherait en Haïti, au Sahel (Mali, Burkina Faso) ou en France. Elle se termine par « Et vous ? ».
+- Short : teaser. Il cite Haïti, le Mali, le Burkina Faso et la France face aux gangs, puis Bukele, puis les chiffres 80 000, 40 000 et −98 %. Une bannière « VIDÉO COMPLÈTE SUR LA CHAÎNE » reste à l'écran, et il finit par un appel au like et à l'abonnement.
+
+**Mission :**
+1. Regarde dans Studio > Statistiques > Audience quand mes spectateurs sont en ligne, et ajuste les horaires ci-dessous si un meilleur créneau apparaît.
+2. Mets en ligne la vidéo longue avec le titre, la description, les chapitres, les tags, la miniature et les paramètres ci-dessous. Vérifie le résultat de la vérification des droits d'auteur. Programme-la, ne la publie pas tout de suite.
+3. Mets en ligne le Short avec ses infos et sa miniature. Mets la vidéo longue comme « Vidéo associée » et remplace [lien de la vidéo longue] par le vrai lien. Programme-le environ 23 h après la vidéo longue.
+4. Vérifie dans Studio que les deux vidéos sont bien « Programmées ».
+5. Ne touche à aucune vidéo déjà publiée. Demande-moi avant toute action qui coûte de l'argent ou qui est irréversible.
+6. Rapport final : titres, descriptions, hashtags, dates et heures, liens, problèmes rencontrés.
+
+---
 # Publication YouTube : GRAIN DE SABLE / Bukele
 
 ## VIDÉO LONGUE (BUKELE_documentaire_complet.mp4, 16:28)
