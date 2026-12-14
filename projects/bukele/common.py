@@ -137,3 +137,25 @@ def typed(d, y, s, f, t, t0, cps, fill):
 def run(main_file_globals):
     a, b, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
     E.render(range(a, b), out)
+
+# --- alignment lookups (global voiceover time) -----------------------------
+import json as _json, re as _re
+ALIGN = _json.load(open("/home/user/HSM/projects/bukele/align.json"))
+def G(prefix, after=0.0, word=None):
+    """start time of the first phrase starting with `prefix` (after `after`);
+    with `word`, the estimated start of that word inside the phrase."""
+    for o in ALIGN:
+        if o["start"] >= after - .01 and o["phrase"].startswith(prefix):
+            if word is None: return o["start"]
+            ws = o["phrase"].split(); acc = 0; tot = max(1, sum(_syl(w) for w in ws))
+            for w in ws:
+                if w.strip("«»,.:;?!").startswith(word): return o["start"] + (o["end"] - o["start"]) * acc / tot
+                acc += _syl(w)
+            raise KeyError(word)
+    raise KeyError(prefix)
+def GE(prefix, after=0.0):
+    for o in ALIGN:
+        if o["start"] >= after - .01 and o["phrase"].startswith(prefix): return o["end"]
+    raise KeyError(prefix)
+def _syl(w):
+    w = w.lower(); n = len(_re.findall(r"[aeiouyàâäéèêëîïôöûùüœ]+", w)); return max(1, n)

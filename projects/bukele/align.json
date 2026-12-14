@@ -1,0 +1,1773 @@
+[
+{
+"line": 1,
+"phrase": "À Marseille,",
+"start": 0.0,
+"end": 0.54,
+"syl": 3
+},
+{
+"line": 1,
+"phrase": "dans certains quartiers du nord de la ville,",
+"start": 0.54,
+"end": 2.34,
+"syl": 10
+},
+{
+"line": 1,
+"phrase": "la criminalité et le trafic de drogue font partie du quotidien.",
+"start": 2.34,
+"end": 5.95,
+"syl": 20
+},
+{
+"line": 2,
+"phrase": "Des règlements de comptes peuvent bouleverser des familles entières.",
+"start": 6.58,
+"end": 9.25,
+"syl": 16
+},
+{
+"line": 2,
+"phrase": "Des habitants vivent parfois avec la peur de sortir de chez eux.",
+"start": 9.76,
+"end": 12.42,
+"syl": 17
+},
+{
+"line": 3,
+"phrase": "En Haïti,",
+"start": 13.42,
+"end": 14.03,
+"syl": 3
+},
+{
+"line": 3,
+"phrase": "à Port-au-Prince,",
+"start": 14.03,
+"end": 14.84,
+"syl": 4
+},
+{
+"line": 3,
+"phrase": "la situation est encore plus inquiétante.",
+"start": 14.84,
+"end": 17.09,
+"syl": 11
+},
+{
+"line": 3,
+"phrase": "Des groupes armés contrôlent des quartiers entiers,",
+"start": 17.55,
+"end": 19.66,
+"syl": 11
+},
+{
+"line": 3,
+"phrase": "imposent leurs règles et peuvent empêcher les habitants de circuler librement.",
+"start": 19.94,
+"end": 23.26,
+"syl": 19
+},
+{
+"line": 4,
+"phrase": "Des familles sont contraintes de fuir leurs maisons,",
+"start": 23.83,
+"end": 25.86,
+"syl": 11
+},
+{
+"line": 4,
+"phrase": "des commerces ferment et certaines institutions ne parviennent plus à assurer leurs missions.",
+"start": 26.17,
+"end": 30.11,
+"syl": 22
+},
+{
+"line": 5,
+"phrase": "Au Mali et au Burkina Faso,",
+"start": 30.73,
+"end": 32.27,
+"syl": 10
+},
+{
+"line": 5,
+"phrase": "des populations vivent également sous la menace de groupes armés qui défient l'autorité de l'État et contrôlent parfois des territoires entiers.",
+"start": 32.46,
+"end": 38.87,
+"syl": 38
+},
+{
+"line": 6,
+"phrase": "Mais imaginez un instant qu'un président arrive au pouvoir et décide de reprendre le contrôle de son pays.",
+"start": 39.9,
+"end": 45.4,
+"syl": 29
+},
+{
+"line": 7,
+"phrase": "Imaginez qu'en quelques années,",
+"start": 45.97,
+"end": 47.44,
+"syl": 10
+},
+{
+"line": 7,
+"phrase": "les criminels qui faisaient autrefois la loi se retrouvent derrière les barreaux.",
+"start": 47.61,
+"end": 51.11,
+"syl": 20
+},
+{
+"line": 8,
+"phrase": "Imaginez que les habitants puissent à nouveau marcher dans des quartiers qu'ils évitaient depuis des années.",
+"start": 51.7,
+"end": 56.14,
+"syl": 29
+},
+{
+"line": 8,
+"phrase": "Que les commerçants puissent ouvrir leurs boutiques sans payer de taxes imposées par des organisations criminelles.",
+"start": 56.58,
+"end": 61.46,
+"syl": 29
+},
+{
+"line": 9,
+"phrase": "Et imaginez que ce président construise l'une des prisons les plus sécurisées du monde pour y enfermer des dizaines de milliers de membres présumés de gangs.",
+"start": 61.99,
+"end": 72.05,
+"syl": 41
+},
+{
+"line": 10,
+"phrase": "Ce président existe.",
+"start": 72.38,
+"end": 73.13,
+"syl": 5
+},
+{
+"line": 10,
+"phrase": "Il s'appelle Nayib Bukele.",
+"start": 73.13,
+"end": 74.03,
+"syl": 6
+},
+{
+"line": 10,
+"phrase": "Et son pays,",
+"start": 74.4,
+"end": 75.02,
+"syl": 3
+},
+{
+"line": 10,
+"phrase": "c'est le Salvador.",
+"start": 75.35,
+"end": 76.35,
+"syl": 5
+},
+{
+"line": 11,
+"phrase": "Aujourd'hui,",
+"start": 77.3,
+"end": 77.94,
+"syl": 3
+},
+{
+"line": 11,
+"phrase": "son nom divise le monde entier.",
+"start": 77.94,
+"end": 79.65,
+"syl": 8
+},
+{
+"line": 11,
+"phrase": "Pour certains,",
+"start": 80.09,
+"end": 80.69,
+"syl": 3
+},
+{
+"line": 11,
+"phrase": "il est l'homme qui a sauvé son pays.",
+"start": 80.89,
+"end": 82.42,
+"syl": 9
+},
+{
+"line": 11,
+"phrase": "Pour d'autres,",
+"start": 82.91,
+"end": 83.35,
+"syl": 2
+},
+{
+"line": 11,
+"phrase": "il représente un danger pour la démocratie et les droits humains.",
+"start": 83.72,
+"end": 86.62,
+"syl": 18
+},
+{
+"line": 12,
+"phrase": "Mais comment un petit pays d'Amérique centrale,",
+"start": 87.16,
+"end": 89.26,
+"syl": 12
+},
+{
+"line": 12,
+"phrase": "autrefois considéré comme l'un des endroits les plus dangereux du monde,",
+"start": 89.26,
+"end": 92.59,
+"syl": 19
+},
+{
+"line": 12,
+"phrase": "a-t-il pu connaître une telle transformation ?",
+"start": 92.81,
+"end": 94.77,
+"syl": 12
+},
+{
+"line": 13,
+"phrase": "Et surtout,",
+"start": 95.23,
+"end": 95.71,
+"syl": 3
+},
+{
+"line": 13,
+"phrase": "son modèle pourrait-il inspirer Haïti,",
+"start": 96.06,
+"end": 98.01,
+"syl": 11
+},
+{
+"line": 13,
+"phrase": "certains pays africains ou même des pays européens ?",
+"start": 98.18,
+"end": 100.74,
+"syl": 13
+},
+{
+"line": 14,
+"phrase": "Pour comprendre cette histoire,",
+"start": 101.47,
+"end": 102.76,
+"syl": 6
+},
+{
+"line": 14,
+"phrase": "il faut d'abord revenir en arrière.",
+"start": 103.03,
+"end": 104.59,
+"syl": 10
+},
+{
+"line": 15,
+"phrase": "Avant l'arrivée de Nayib Bukele au pouvoir,",
+"start": 105.29,
+"end": 107.42,
+"syl": 12
+},
+{
+"line": 15,
+"phrase": "le Salvador était profondément marqué par la violence.",
+"start": 107.66,
+"end": 110.28,
+"syl": 15
+},
+{
+"line": 16,
+"phrase": "Pendant des années,",
+"start": 110.8,
+"end": 111.71,
+"syl": 5
+},
+{
+"line": 16,
+"phrase": "deux grandes organisations criminelles ont imposé leur influence :",
+"start": 111.71,
+"end": 114.81,
+"syl": 17
+},
+{
+"line": 16,
+"phrase": "la MS-13,",
+"start": 115.24,
+"end": 116.21,
+"syl": 5
+},
+{
+"line": 16,
+"phrase": "également connue sous le nom de Mara Salvatrucha,",
+"start": 116.44,
+"end": 118.75,
+"syl": 15
+},
+{
+"line": 16,
+"phrase": "et le Barrio 18.",
+"start": 119.11,
+"end": 120.17,
+"syl": 6
+},
+{
+"line": 17,
+"phrase": "Mais pour comprendre leur puissance,",
+"start": 120.71,
+"end": 122.21,
+"syl": 7
+},
+{
+"line": 17,
+"phrase": "il faut remonter encore plus loin.",
+"start": 122.46,
+"end": 124.01,
+"syl": 9
+},
+{
+"line": 17,
+"phrase": "Le Salvador a connu une guerre civile particulièrement meurtrière entre 1980 et 1992.",
+"start": 124.24,
+"end": 130.56,
+"syl": 33
+},
+{
+"line": 18,
+"phrase": "Ce conflit a profondément fragilisé le pays.",
+"start": 131.12,
+"end": 133.69,
+"syl": 13
+},
+{
+"line": 18,
+"phrase": "Après la guerre,",
+"start": 134.38,
+"end": 135.09,
+"syl": 4
+},
+{
+"line": 18,
+"phrase": "les difficultés économiques,",
+"start": 135.47,
+"end": 137.13,
+"syl": 10
+},
+{
+"line": 18,
+"phrase": "les inégalités et le manque de perspectives ont contribué à créer un environnement favorable au développement de la criminalité.",
+"start": 137.13,
+"end": 143.78,
+"syl": 40
+},
+{
+"line": 19,
+"phrase": "Parallèlement,",
+"start": 144.37,
+"end": 145.04,
+"syl": 4
+},
+{
+"line": 19,
+"phrase": "des réseaux de gangs se sont développés,",
+"start": 145.2,
+"end": 146.89,
+"syl": 11
+},
+{
+"line": 19,
+"phrase": "notamment à travers des Salvadoriens qui avaient vécu aux États-Unis avant d'être renvoyés dans leur pays d'origine.",
+"start": 147.13,
+"end": 152.44,
+"syl": 31
+},
+{
+"line": 20,
+"phrase": "La MS-13 et le Barrio 18 ont progressivement étendu leur influence.",
+"start": 152.93,
+"end": 157.28,
+"syl": 22
+},
+{
+"line": 20,
+"phrase": "Ces organisations ne se limitaient pas à vendre de la drogue.",
+"start": 157.81,
+"end": 160.5,
+"syl": 18
+},
+{
+"line": 21,
+"phrase": "Elles contrôlaient des territoires,",
+"start": 160.91,
+"end": 162.31,
+"syl": 8
+},
+{
+"line": 21,
+"phrase": "imposaient des extorsions aux commerçants,",
+"start": 162.56,
+"end": 164.4,
+"syl": 11
+},
+{
+"line": 21,
+"phrase": "menaçaient les habitants et recrutaient parfois des jeunes dès leur adolescence.",
+"start": 164.75,
+"end": 168.75,
+"syl": 21
+},
+{
+"line": 22,
+"phrase": "Un petit commerçant pouvait être obligé de payer une somme régulière simplement pour avoir le droit de travailler.",
+"start": 169.28,
+"end": 174.52,
+"syl": 31
+},
+{
+"line": 23,
+"phrase": "Un chauffeur de bus pouvait être menacé parce qu'il refusait de payer.",
+"start": 175.02,
+"end": 178.19,
+"syl": 19
+},
+{
+"line": 23,
+"phrase": "Une famille pouvait vivre dans la peur simplement parce qu'elle habitait dans le mauvais quartier.",
+"start": 178.7,
+"end": 182.95,
+"syl": 24
+},
+{
+"line": 24,
+"phrase": "Dans certaines zones,",
+"start": 183.52,
+"end": 184.42,
+"syl": 4
+},
+{
+"line": 24,
+"phrase": "ce n'était plus véritablement l'État qui dictait les règles.",
+"start": 184.72,
+"end": 187.26,
+"syl": 15
+},
+{
+"line": 24,
+"phrase": "C'étaient les gangs.",
+"start": 187.65,
+"end": 188.51,
+"syl": 4
+},
+{
+"line": 25,
+"phrase": "Et les conséquences étaient terribles.",
+"start": 189.02,
+"end": 190.77,
+"syl": 9
+},
+{
+"line": 25,
+"phrase": "En 2015,",
+"start": 191.37,
+"end": 192.19,
+"syl": 5
+},
+{
+"line": 25,
+"phrase": "le Salvador a enregistré environ 106 homicides pour 100 000 habitants.",
+"start": 192.42,
+"end": 196.26,
+"syl": 23
+},
+{
+"line": 26,
+"phrase": "Le pays figurait alors parmi les endroits les plus meurtriers au monde en dehors des zones de guerre.",
+"start": 196.75,
+"end": 201.42,
+"syl": 25
+},
+{
+"line": 27,
+"phrase": "La population était épuisée.",
+"start": 201.94,
+"end": 203.64,
+"syl": 10
+},
+{
+"line": 27,
+"phrase": "Les habitants voulaient pouvoir travailler,",
+"start": 204.15,
+"end": 205.87,
+"syl": 11
+},
+{
+"line": 27,
+"phrase": "étudier et se déplacer sans avoir peur.",
+"start": 206.08,
+"end": 208.58,
+"syl": 12
+},
+{
+"line": 28,
+"phrase": "C'est dans ce contexte qu'un homme va progressivement s'imposer sur la scène politique.",
+"start": 209.07,
+"end": 212.9,
+"syl": 23
+},
+{
+"line": 28,
+"phrase": "Son nom :",
+"start": 212.9,
+"end": 213.23,
+"syl": 2
+},
+{
+"line": 28,
+"phrase": "Nayib Bukele.",
+"start": 213.63,
+"end": 214.14,
+"syl": 3
+},
+{
+"line": 29,
+"phrase": "Né le 24 juillet 1981,",
+"start": 214.59,
+"end": 217.41,
+"syl": 13
+},
+{
+"line": 29,
+"phrase": "Nayib Bukele commence sa carrière politique au niveau local.",
+"start": 217.41,
+"end": 221.1,
+"syl": 17
+},
+{
+"line": 29,
+"phrase": "Il devient maire de Nuevo Cuscatlán,",
+"start": 221.2,
+"end": 223.51,
+"syl": 9
+},
+{
+"line": 29,
+"phrase": "puis maire de San Salvador,",
+"start": 223.51,
+"end": 225.31,
+"syl": 7
+},
+{
+"line": 29,
+"phrase": "la capitale du pays.",
+"start": 225.31,
+"end": 226.85,
+"syl": 6
+},
+{
+"line": 30,
+"phrase": "Très rapidement,",
+"start": 227.14,
+"end": 227.86,
+"syl": 4
+},
+{
+"line": 30,
+"phrase": "il construit une image différente de celle des politiciens traditionnels.",
+"start": 227.86,
+"end": 231.64,
+"syl": 21
+},
+{
+"line": 31,
+"phrase": "Jeune,",
+"start": 232.07,
+"end": 232.3,
+"syl": 1
+},
+{
+"line": 31,
+"phrase": "très présent sur les réseaux sociaux,",
+"start": 232.3,
+"end": 234.11,
+"syl": 8
+},
+{
+"line": 31,
+"phrase": "direct dans sa communication,",
+"start": 234.11,
+"end": 236.15,
+"syl": 9
+},
+{
+"line": 31,
+"phrase": "il utilise Internet pour s'adresser directement à la population.",
+"start": 236.49,
+"end": 240.3,
+"syl": 20
+},
+{
+"line": 32,
+"phrase": "Il promet de combattre la corruption,",
+"start": 240.59,
+"end": 243.31,
+"syl": 10
+},
+{
+"line": 32,
+"phrase": "de moderniser le pays et de rompre avec les anciennes pratiques politiques.",
+"start": 243.31,
+"end": 249.3,
+"syl": 22
+},
+{
+"line": 33,
+"phrase": "En 2019,",
+"start": 249.69,
+"end": 250.6,
+"syl": 5
+},
+{
+"line": 33,
+"phrase": "il remporte l'élection présidentielle avec un discours de changement.",
+"start": 250.6,
+"end": 253.9,
+"syl": 18
+},
+{
+"line": 34,
+"phrase": "Mais Bukele ne veut pas seulement changer l'image du Salvador.",
+"start": 254.28,
+"end": 257.25,
+"syl": 16
+},
+{
+"line": 34,
+"phrase": "Il veut reprendre le contrôle du territoire.",
+"start": 257.5,
+"end": 259.68,
+"syl": 11
+},
+{
+"line": 34,
+"phrase": "Et pour cela,",
+"start": 260.01,
+"end": 260.61,
+"syl": 4
+},
+{
+"line": 34,
+"phrase": "il va lancer une stratégie particulièrement controversée.",
+"start": 260.61,
+"end": 263.31,
+"syl": 18
+},
+{
+"line": 35,
+"phrase": "En juin 2019,",
+"start": 263.77,
+"end": 264.94,
+"syl": 6
+},
+{
+"line": 35,
+"phrase": "son gouvernement présente le Plan de contrôle territorial.",
+"start": 264.94,
+"end": 267.87,
+"syl": 15
+},
+{
+"line": 35,
+"phrase": "L'objectif est de renforcer la présence de l'État,",
+"start": 268.21,
+"end": 270.59,
+"syl": 14
+},
+{
+"line": 35,
+"phrase": "de combattre les gangs et de réduire leur influence sur la population.",
+"start": 270.78,
+"end": 273.97,
+"syl": 18
+},
+{
+"line": 36,
+"phrase": "Les forces de sécurité sont déployées dans différentes zones.",
+"start": 274.34,
+"end": 276.99,
+"syl": 15
+},
+{
+"line": 36,
+"phrase": "Les opérations contre les organisations criminelles s'intensifient.",
+"start": 277.22,
+"end": 280.24,
+"syl": 19
+},
+{
+"line": 37,
+"phrase": "Mais le véritable tournant arrive en mars 2022.",
+"start": 280.62,
+"end": 283.31,
+"syl": 15
+},
+{
+"line": 37,
+"phrase": "Après une nouvelle vague meurtrière attribuée aux gangs,",
+"start": 283.65,
+"end": 286.09,
+"syl": 15
+},
+{
+"line": 37,
+"phrase": "le gouvernement déclare un état d'exception.",
+"start": 286.3,
+"end": 289.27,
+"syl": 12
+},
+{
+"line": 38,
+"phrase": "Et là,",
+"start": 289.63,
+"end": 289.96,
+"syl": 2
+},
+{
+"line": 38,
+"phrase": "tout change.",
+"start": 289.96,
+"end": 290.29,
+"syl": 2
+},
+{
+"line": 39,
+"phrase": "L'état d'exception permet notamment aux autorités de suspendre certaines garanties habituelles de procédure et d'élargir considérablement leurs pouvoirs d'arrestation.",
+"start": 290.68,
+"end": 298.51,
+"syl": 45
+},
+{
+"line": 40,
+"phrase": "La police et l'armée lancent alors une vaste campagne contre les organisations criminelles.",
+"start": 298.86,
+"end": 302.9,
+"syl": 24
+},
+{
+"line": 40,
+"phrase": "Des milliers de personnes sont arrêtées.",
+"start": 303.15,
+"end": 304.94,
+"syl": 10
+},
+{
+"line": 40,
+"phrase": "Puis des dizaines de milliers.",
+"start": 305.17,
+"end": 306.61,
+"syl": 7
+},
+{
+"line": 41,
+"phrase": "Les opérations se multiplient dans les quartiers considérés comme des bastions des gangs.",
+"start": 306.97,
+"end": 310.57,
+"syl": 23
+},
+{
+"line": 42,
+"phrase": "Le gouvernement affirme vouloir démanteler définitivement les structures criminelles qui contrôlaient le pays depuis des décennies.",
+"start": 310.86,
+"end": 316.56,
+"syl": 35
+},
+{
+"line": 43,
+"phrase": "Son message est clair :",
+"start": 316.87,
+"end": 317.87,
+"syl": 5
+},
+{
+"line": 43,
+"phrase": "le temps où les gangs pouvaient contrôler librement les rues doit prendre fin.",
+"start": 318.13,
+"end": 321.65,
+"syl": 17
+},
+{
+"line": 44,
+"phrase": "Mais une question importante se pose :",
+"start": 322.31,
+"end": 324.02,
+"syl": 10
+},
+{
+"line": 44,
+"phrase": "que faire de toutes ces personnes arrêtées ?",
+"start": 324.37,
+"end": 326.22,
+"syl": 10
+},
+{
+"line": 45,
+"phrase": "La réponse de Bukele va prendre la forme d'un immense complexe pénitentiaire.",
+"start": 326.65,
+"end": 330.72,
+"syl": 19
+},
+{
+"line": 45,
+"phrase": "Le CECOT,",
+"start": 331.07,
+"end": 331.78,
+"syl": 3
+},
+{
+"line": 45,
+"phrase": "le Centre de confinement du terrorisme.",
+"start": 331.78,
+"end": 334.13,
+"syl": 10
+},
+{
+"line": 46,
+"phrase": "Inaugurée en 2023,",
+"start": 334.55,
+"end": 336.05,
+"syl": 9
+},
+{
+"line": 46,
+"phrase": "cette prison de très haute sécurité est conçue pour accueillir jusqu'à 40 000 détenus.",
+"start": 336.05,
+"end": 340.36,
+"syl": 26
+},
+{
+"line": 47,
+"phrase": "Le complexe est immense.",
+"start": 340.7,
+"end": 342.17,
+"syl": 6
+},
+{
+"line": 47,
+"phrase": "Les conditions de détention y sont extrêmement strictes.",
+"start": 342.4,
+"end": 345.04,
+"syl": 14
+},
+{
+"line": 47,
+"phrase": "Les détenus sont soumis à un contrôle permanent et les autorités cherchent à empêcher toute communication entre les membres des gangs.",
+"start": 345.32,
+"end": 351.44,
+"syl": 35
+},
+{
+"line": 48,
+"phrase": "Les images de cette prison vont rapidement faire le tour du monde.",
+"start": 351.95,
+"end": 354.72,
+"syl": 16
+},
+{
+"line": 49,
+"phrase": "Des rangées de détenus,",
+"start": 355.1,
+"end": 356.4,
+"syl": 7
+},
+{
+"line": 49,
+"phrase": "des cellules surpeuplées,",
+"start": 356.4,
+"end": 357.51,
+"syl": 6
+},
+{
+"line": 49,
+"phrase": "des gardiens lourdement équipés et un environnement conçu pour empêcher les organisations criminelles de continuer à fonctionner depuis l'intérieur des prisons.",
+"start": 357.51,
+"end": 365.83,
+"syl": 45
+},
+{
+"line": 50,
+"phrase": "Car il faut comprendre une chose :",
+"start": 366.3,
+"end": 367.53,
+"syl": 8
+},
+{
+"line": 50,
+"phrase": "pendant longtemps,",
+"start": 367.94,
+"end": 368.67,
+"syl": 4
+},
+{
+"line": 50,
+"phrase": "les prisons salvadoriennes elles-mêmes ont été utilisées par les gangs comme des centres de commandement.",
+"start": 368.67,
+"end": 373.66,
+"syl": 27
+},
+{
+"line": 51,
+"phrase": "Certains chefs pouvaient continuer à diriger leurs organisations depuis leur cellule,",
+"start": 374.08,
+"end": 377.77,
+"syl": 23
+},
+{
+"line": 51,
+"phrase": "transmettre des ordres et maintenir leur influence à l'extérieur.",
+"start": 378.0,
+"end": 381.08,
+"syl": 15
+},
+{
+"line": 52,
+"phrase": "Le CECOT représente donc aussi une tentative de couper ces communications et de rendre beaucoup plus difficile le fonctionnement des réseaux criminels.",
+"start": 381.55,
+"end": 388.93,
+"syl": 42
+},
+{
+"line": 53,
+"phrase": "Pour les partisans de Bukele,",
+"start": 389.41,
+"end": 390.85,
+"syl": 8
+},
+{
+"line": 53,
+"phrase": "c'est le symbole d'un État qui reprend enfin le contrôle.",
+"start": 390.85,
+"end": 393.55,
+"syl": 15
+},
+{
+"line": 54,
+"phrase": "Pour ses détracteurs,",
+"start": 394.0,
+"end": 394.88,
+"syl": 5
+},
+{
+"line": 54,
+"phrase": "c'est aussi le symbole d'une politique pénitentiaire extrêmement dure,",
+"start": 394.88,
+"end": 398.21,
+"syl": 19
+},
+{
+"line": 54,
+"phrase": "dans laquelle les droits des détenus risquent de disparaître derrière la logique sécuritaire.",
+"start": 398.21,
+"end": 402.6,
+"syl": 25
+},
+{
+"line": 55,
+"phrase": "Mais alors,",
+"start": 403.14,
+"end": 403.7,
+"syl": 3
+},
+{
+"line": 55,
+"phrase": "est-ce que cette stratégie a réellement fonctionné ?",
+"start": 403.89,
+"end": 406.21,
+"syl": 12
+},
+{
+"line": 56,
+"phrase": "C'est ici que les chiffres deviennent particulièrement importants.",
+"start": 406.67,
+"end": 409.27,
+"syl": 16
+},
+{
+"line": 56,
+"phrase": "Selon les statistiques officielles du gouvernement salvadorien,",
+"start": 409.69,
+"end": 412.82,
+"syl": 18
+},
+{
+"line": 56,
+"phrase": "le taux d'homicides a fortement diminué.",
+"start": 412.82,
+"end": 414.73,
+"syl": 11
+},
+{
+"line": 57,
+"phrase": "En 2015,",
+"start": 415.17,
+"end": 415.98,
+"syl": 5
+},
+{
+"line": 57,
+"phrase": "il était d'environ 106 homicides pour 100 000 habitants.",
+"start": 415.98,
+"end": 418.72,
+"syl": 17
+},
+{
+"line": 57,
+"phrase": "En 2019,",
+"start": 419.1,
+"end": 420.01,
+"syl": 5
+},
+{
+"line": 57,
+"phrase": "il dépassait encore les 30.",
+"start": 420.01,
+"end": 421.46,
+"syl": 8
+},
+{
+"line": 58,
+"phrase": "En 2022,",
+"start": 421.89,
+"end": 422.68,
+"syl": 5
+},
+{
+"line": 58,
+"phrase": "il était descendu autour de 7,",
+"start": 422.68,
+"end": 424.59,
+"syl": 12
+},
+{
+"line": 58,
+"phrase": "8.",
+"start": 424.59,
+"end": 425.06,
+"syl": 3
+},
+{
+"line": 58,
+"phrase": "En 2023,",
+"start": 425.39,
+"end": 426.19,
+"syl": 5
+},
+{
+"line": 58,
+"phrase": "il était d'environ 2,",
+"start": 426.19,
+"end": 427.63,
+"syl": 9
+},
+{
+"line": 58,
+"phrase": "4.",
+"start": 427.63,
+"end": 428.12,
+"syl": 3
+},
+{
+"line": 58,
+"phrase": "En 2024,",
+"start": 428.55,
+"end": 429.44,
+"syl": 5
+},
+{
+"line": 58,
+"phrase": "il était proche de 1,",
+"start": 429.44,
+"end": 430.87,
+"syl": 8
+},
+{
+"line": 58,
+"phrase": "9.",
+"start": 430.87,
+"end": 431.41,
+"syl": 3
+},
+{
+"line": 59,
+"phrase": "Et en janvier 2026,",
+"start": 431.83,
+"end": 433.25,
+"syl": 8
+},
+{
+"line": 59,
+"phrase": "les autorités ont annoncé que le Salvador avait enregistré 82 homicides pour l'ensemble de l'année 2025,",
+"start": 433.48,
+"end": 439.78,
+"syl": 37
+},
+{
+"line": 59,
+"phrase": "soit un taux officiel de 1,",
+"start": 439.78,
+"end": 441.48,
+"syl": 10
+},
+{
+"line": 59,
+"phrase": "3 pour 100 000 habitants.",
+"start": 441.48,
+"end": 443.01,
+"syl": 9
+},
+{
+"line": 60,
+"phrase": "C'est une chute spectaculaire par rapport à la situation que connaissait le pays dix ans plus tôt.",
+"start": 443.44,
+"end": 447.81,
+"syl": 26
+},
+{
+"line": 61,
+"phrase": "Dans la vie quotidienne,",
+"start": 448.27,
+"end": 449.36,
+"syl": 6
+},
+{
+"line": 61,
+"phrase": "de nombreux Salvadoriens disent ressentir un changement.",
+"start": 449.36,
+"end": 451.92,
+"syl": 14
+},
+{
+"line": 61,
+"phrase": "Des habitants qui évitaient autrefois certains quartiers peuvent désormais s'y déplacer plus librement.",
+"start": 452.29,
+"end": 456.72,
+"syl": 26
+},
+{
+"line": 62,
+"phrase": "Des commerçants peuvent travailler avec moins de pression.",
+"start": 457.11,
+"end": 459.37,
+"syl": 14
+},
+{
+"line": 62,
+"phrase": "Des familles ont retrouvé une certaine tranquillité.",
+"start": 459.72,
+"end": 462.05,
+"syl": 15
+},
+{
+"line": 63,
+"phrase": "Et cette transformation a également des conséquences économiques.",
+"start": 462.38,
+"end": 465.57,
+"syl": 19
+},
+{
+"line": 63,
+"phrase": "Lorsqu'un quartier devient plus sûr,",
+"start": 465.78,
+"end": 467.45,
+"syl": 9
+},
+{
+"line": 63,
+"phrase": "les activités commerciales peuvent reprendre.",
+"start": 467.61,
+"end": 469.68,
+"syl": 11
+},
+{
+"line": 63,
+"phrase": "Les transports deviennent plus accessibles.",
+"start": 470.01,
+"end": 471.86,
+"syl": 9
+},
+{
+"line": 64,
+"phrase": "Les entreprises peuvent envisager de s'installer dans des zones qu'elles considéraient auparavant comme trop dangereuses.",
+"start": 472.28,
+"end": 477.53,
+"syl": 31
+},
+{
+"line": 65,
+"phrase": "Le tourisme peut également bénéficier d'une meilleure image internationale.",
+"start": 478.01,
+"end": 481.48,
+"syl": 21
+},
+{
+"line": 65,
+"phrase": "Le Salvador,",
+"start": 481.94,
+"end": 482.68,
+"syl": 4
+},
+{
+"line": 65,
+"phrase": "longtemps associé à la violence,",
+"start": 482.68,
+"end": 484.36,
+"syl": 9
+},
+{
+"line": 65,
+"phrase": "cherche désormais à se présenter comme un pays plus sûr et plus attractif.",
+"start": 484.64,
+"end": 488.37,
+"syl": 19
+},
+{
+"line": 66,
+"phrase": "Ces résultats expliquent pourquoi Nayib Bukele bénéficie d'un soutien populaire important dans son pays.",
+"start": 488.86,
+"end": 494.07,
+"syl": 28
+},
+{
+"line": 67,
+"phrase": "Mais attention :",
+"start": 494.49,
+"end": 495.23,
+"syl": 4
+},
+{
+"line": 67,
+"phrase": "il faut aussi comprendre l'autre côté de cette histoire.",
+"start": 495.53,
+"end": 498.21,
+"syl": 13
+},
+{
+"line": 68,
+"phrase": "Car derrière les statistiques et les images de sécurité retrouvée,",
+"start": 498.61,
+"end": 501.81,
+"syl": 20
+},
+{
+"line": 68,
+"phrase": "il existe une réalité beaucoup plus complexe.",
+"start": 502.25,
+"end": 504.74,
+"syl": 13
+},
+{
+"line": 69,
+"phrase": "Des organisations de défense des droits humains,",
+"start": 504.84,
+"end": 507.36,
+"syl": 13
+},
+{
+"line": 69,
+"phrase": "notamment Human Rights Watch et Amnesty International,",
+"start": 507.36,
+"end": 510.27,
+"syl": 15
+},
+{
+"line": 69,
+"phrase": "ont documenté de graves abus dans le cadre de l'état d'exception.",
+"start": 510.66,
+"end": 513.75,
+"syl": 18
+},
+{
+"line": 70,
+"phrase": "Elles évoquent des arrestations arbitraires,",
+"start": 514.13,
+"end": 516.5,
+"syl": 12
+},
+{
+"line": 70,
+"phrase": "des détentions sans garanties suffisantes,",
+"start": 516.5,
+"end": 518.67,
+"syl": 11
+},
+{
+"line": 70,
+"phrase": "des mauvais traitements,",
+"start": 518.92,
+"end": 519.94,
+"syl": 6
+},
+{
+"line": 70,
+"phrase": "des disparitions forcées et des décès en détention.",
+"start": 520.12,
+"end": 522.78,
+"syl": 15
+},
+{
+"line": 71,
+"phrase": "Des personnes auraient été arrêtées sans preuves solides de leur appartenance à un gang.",
+"start": 523.25,
+"end": 527.37,
+"syl": 23
+},
+{
+"line": 71,
+"phrase": "Des familles affirment ne pas avoir obtenu d'informations suffisantes sur le sort de leurs proches.",
+"start": 527.68,
+"end": 532.59,
+"syl": 25
+},
+{
+"line": 72,
+"phrase": "Et certaines organisations dénoncent le fait que des personnes innocentes aient pu être prises dans les opérations massives.",
+"start": 532.93,
+"end": 538.96,
+"syl": 31
+},
+{
+"line": 73,
+"phrase": "Le problème est donc fondamental :",
+"start": 539.42,
+"end": 541.09,
+"syl": 9
+},
+{
+"line": 73,
+"phrase": "comment distinguer un véritable membre d'une organisation criminelle d'une personne simplement soupçonnée,",
+"start": 541.49,
+"end": 547.05,
+"syl": 26
+},
+{
+"line": 73,
+"phrase": "accusée à tort ou arrêtée sans preuves suffisantes ?",
+"start": 547.05,
+"end": 550.05,
+"syl": 14
+},
+{
+"line": 74,
+"phrase": "La sécurité ne peut pas reposer uniquement sur le nombre d'arrestations.",
+"start": 550.54,
+"end": 554.19,
+"syl": 21
+},
+{
+"line": 74,
+"phrase": "Il faut aussi que les accusations soient examinées,",
+"start": 554.51,
+"end": 557.44,
+"syl": 15
+},
+{
+"line": 74,
+"phrase": "que les preuves soient vérifiées et que les innocents puissent défendre leurs droits.",
+"start": 557.44,
+"end": 560.95,
+"syl": 18
+},
+{
+"line": 75,
+"phrase": "Et le problème ne concerne pas uniquement les arrestations.",
+"start": 561.49,
+"end": 564.14,
+"syl": 16
+},
+{
+"line": 75,
+"phrase": "Sur le plan politique,",
+"start": 564.53,
+"end": 565.88,
+"syl": 7
+},
+{
+"line": 75,
+"phrase": "le pouvoir de Bukele suscite également de nombreuses inquiétudes.",
+"start": 565.88,
+"end": 569.15,
+"syl": 17
+},
+{
+"line": 76,
+"phrase": "En juillet 2025,",
+"start": 569.58,
+"end": 570.94,
+"syl": 7
+},
+{
+"line": 76,
+"phrase": "une réforme constitutionnelle a ouvert la voie à la réélection présidentielle sans limite de mandats.",
+"start": 570.94,
+"end": 576.57,
+"syl": 29
+},
+{
+"line": 76,
+"phrase": "Cette décision a provoqué de vives critiques de la part de ceux qui craignent une concentration excessive du pouvoir.",
+"start": 576.98,
+"end": 583.09,
+"syl": 32
+},
+{
+"line": 77,
+"phrase": "Cela soulève une question fondamentale :",
+"start": 583.59,
+"end": 585.6,
+"syl": 12
+},
+{
+"line": 77,
+"phrase": "Peut-on obtenir davantage de sécurité tout en fragilisant les institutions démocratiques ?",
+"start": 586.06,
+"end": 591.12,
+"syl": 29
+},
+{
+"line": 78,
+"phrase": "C'est précisément ce qui rend le modèle Bukele aussi controversé.",
+"start": 591.75,
+"end": 595.08,
+"syl": 18
+},
+{
+"line": 79,
+"phrase": "D'un côté,",
+"start": 595.55,
+"end": 596.24,
+"syl": 3
+},
+{
+"line": 79,
+"phrase": "des habitants qui veulent simplement vivre sans peur.",
+"start": 596.24,
+"end": 598.79,
+"syl": 11
+},
+{
+"line": 79,
+"phrase": "De l'autre,",
+"start": 599.14,
+"end": 599.51,
+"syl": 2
+},
+{
+"line": 79,
+"phrase": "des défenseurs des droits humains qui rappellent qu'un État doit aussi respecter la loi lorsqu'il combat les criminels.",
+"start": 599.51,
+"end": 605.51,
+"syl": 32
+},
+{
+"line": 80,
+"phrase": "Et maintenant,",
+"start": 606.01,
+"end": 606.64,
+"syl": 4
+},
+{
+"line": 80,
+"phrase": "revenons à la question qui nous intéresse :",
+"start": 606.64,
+"end": 608.54,
+"syl": 12
+},
+{
+"line": 80,
+"phrase": "est-ce que ce modèle pourrait fonctionner ailleurs ?",
+"start": 608.92,
+"end": 611.23,
+"syl": 12
+},
+{
+"line": 81,
+"phrase": "Commençons par Haïti.",
+"start": 611.76,
+"end": 612.96,
+"syl": 6
+},
+{
+"line": 81,
+"phrase": "Haïti connaît une crise sécuritaire extrêmement grave.",
+"start": 613.53,
+"end": 616.47,
+"syl": 15
+},
+{
+"line": 82,
+"phrase": "À Port-au-Prince,",
+"start": 616.84,
+"end": 617.8,
+"syl": 4
+},
+{
+"line": 82,
+"phrase": "des groupes armés contrôlent ou influencent de vastes portions du territoire.",
+"start": 617.8,
+"end": 621.89,
+"syl": 17
+},
+{
+"line": 82,
+"phrase": "Ils s'attaquent aux habitants,",
+"start": 622.21,
+"end": 623.51,
+"syl": 8
+},
+{
+"line": 82,
+"phrase": "aux entreprises,",
+"start": 623.72,
+"end": 624.53,
+"syl": 4
+},
+{
+"line": 82,
+"phrase": "aux infrastructures et aux institutions.",
+"start": 624.53,
+"end": 626.75,
+"syl": 11
+},
+{
+"line": 83,
+"phrase": "Des routes stratégiques peuvent être bloquées.",
+"start": 627.11,
+"end": 629.27,
+"syl": 10
+},
+{
+"line": 83,
+"phrase": "Des quartiers entiers deviennent inaccessibles.",
+"start": 629.44,
+"end": 631.87,
+"syl": 11
+},
+{
+"line": 83,
+"phrase": "Des familles sont déplacées et des activités économiques sont paralysées.",
+"start": 632.08,
+"end": 635.95,
+"syl": 23
+},
+{
+"line": 84,
+"phrase": "Selon des estimations des Nations unies publiées en 2025,",
+"start": 636.12,
+"end": 639.56,
+"syl": 19
+},
+{
+"line": 84,
+"phrase": "les gangs contrôlaient ou exerçaient leur influence sur environ 85 % de la zone métropolitaine de Port-au-Prince.",
+"start": 639.81,
+"end": 646.38,
+"syl": 35
+},
+{
+"line": 85,
+"phrase": "La situation est donc particulièrement complexe.",
+"start": 646.77,
+"end": 649.3,
+"syl": 13
+},
+{
+"line": 86,
+"phrase": "Mais il existe une différence fondamentale entre Haïti et le Salvador.",
+"start": 649.68,
+"end": 653.57,
+"syl": 21
+},
+{
+"line": 87,
+"phrase": "Au Salvador,",
+"start": 653.89,
+"end": 654.64,
+"syl": 4
+},
+{
+"line": 87,
+"phrase": "l'État disposait encore d'institutions nationales capables de mobiliser des forces de sécurité sur l'ensemble du territoire.",
+"start": 654.64,
+"end": 661.22,
+"syl": 35
+},
+{
+"line": 88,
+"phrase": "En Haïti,",
+"start": 661.64,
+"end": 662.28,
+"syl": 3
+},
+{
+"line": 88,
+"phrase": "les institutions sont beaucoup plus fragilisées.",
+"start": 662.45,
+"end": 664.75,
+"syl": 13
+},
+{
+"line": 88,
+"phrase": "La police manque de moyens,",
+"start": 665.09,
+"end": 666.43,
+"syl": 7
+},
+{
+"line": 88,
+"phrase": "les ressources sont limitées et les autorités ont du mal à exercer leur contrôle dans plusieurs régions.",
+"start": 666.43,
+"end": 671.81,
+"syl": 28
+},
+{
+"line": 89,
+"phrase": "Autrement dit,",
+"start": 672.22,
+"end": 672.82,
+"syl": 3
+},
+{
+"line": 89,
+"phrase": "le problème haïtien ne consiste pas simplement à arrêter des milliers de criminels.",
+"start": 672.82,
+"end": 677.25,
+"syl": 22
+},
+{
+"line": 89,
+"phrase": "Il faut d'abord permettre à l'État de reprendre physiquement le contrôle des territoires.",
+"start": 677.58,
+"end": 682.09,
+"syl": 22
+},
+{
+"line": 90,
+"phrase": "Car comment arrêter durablement des groupes armés si la police ne peut pas sécuriser les quartiers dans lesquels ils se trouvent ?",
+"start": 682.81,
+"end": 688.73,
+"syl": 32
+},
+{
+"line": 91,
+"phrase": "Comment protéger les habitants si les institutions ne peuvent pas garantir leur sécurité après une opération ?",
+"start": 689.09,
+"end": 694.45,
+"syl": 33
+},
+{
+"line": 91,
+"phrase": "Et comment éviter que les mêmes groupes criminels réapparaissent quelques mois plus tard ?",
+"start": 694.75,
+"end": 698.78,
+"syl": 20
+},
+{
+"line": 92,
+"phrase": "Haïti aurait donc besoin d'une police renforcée,",
+"start": 699.28,
+"end": 701.85,
+"syl": 13
+},
+{
+"line": 92,
+"phrase": "d'une justice fonctionnelle,",
+"start": 702.02,
+"end": 703.4,
+"syl": 6
+},
+{
+"line": 92,
+"phrase": "de frontières mieux contrôlées,",
+"start": 703.4,
+"end": 705.02,
+"syl": 7
+},
+{
+"line": 92,
+"phrase": "d'institutions solides et d'une stratégie durable contre le financement des groupes armés.",
+"start": 705.02,
+"end": 710.09,
+"syl": 22
+},
+{
+"line": 93,
+"phrase": "Le modèle Bukele pourrait inspirer certaines méthodes,",
+"start": 710.61,
+"end": 713.2,
+"syl": 14
+},
+{
+"line": 93,
+"phrase": "notamment la coordination des forces de sécurité et la reprise du contrôle territorial.",
+"start": 713.2,
+"end": 717.81,
+"syl": 25
+},
+{
+"line": 94,
+"phrase": "Mais copier simplement les arrestations massives et construire une immense prison ne suffirait pas.",
+"start": 718.21,
+"end": 723.27,
+"syl": 26
+},
+{
+"line": 95,
+"phrase": "Passons maintenant à l'Afrique.",
+"start": 723.72,
+"end": 725.23,
+"syl": 9
+},
+{
+"line": 96,
+"phrase": "Au Mali et au Burkina Faso,",
+"start": 725.65,
+"end": 727.41,
+"syl": 10
+},
+{
+"line": 96,
+"phrase": "la situation sécuritaire est différente de celle du Salvador.",
+"start": 727.41,
+"end": 730.58,
+"syl": 18
+},
+{
+"line": 97,
+"phrase": "Ces deux pays du Sahel font face à des groupes armés insurgés,",
+"start": 730.97,
+"end": 734.12,
+"syl": 16
+},
+{
+"line": 97,
+"phrase": "à des conflits territoriaux et à des crises qui touchent parfois des régions entières.",
+"start": 734.12,
+"end": 738.25,
+"syl": 21
+},
+{
+"line": 98,
+"phrase": "Certaines organisations armées disposent de structures militaires,",
+"start": 738.66,
+"end": 741.87,
+"syl": 17
+},
+{
+"line": 98,
+"phrase": "d'une présence territoriale et de revendications idéologiques.",
+"start": 741.87,
+"end": 745.46,
+"syl": 19
+}
+]

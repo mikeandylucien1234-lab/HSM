@@ -55,11 +55,11 @@ def note_lines(c, h, items):
         out.append(((left, y), (left + len(txt) * 15.7, y), t0, .4))
     return out
 NOTE_WD = 760
-S.UNDER = (note_lines(NOTE_W, 380, [("> UN PAYS FRAGILISÉ", T(133.2)), ("> DIFFICULTÉS ÉCONOMIQUES", T(137.0)),
-                                     ("> INÉGALITÉS", T(139.6)), ("> MANQUE DE PERSPECTIVES", T(141.6))])
-           + note_lines(NOTE_C, 380, [("> CONTRÔLE DES TERRITOIRES", T(161.6)), ("> EXTORSION DES COMMERÇANTS", T(163.4)),
-                                       ("> MENACES SUR LES HABITANTS", T(165.4)), ("> RECRUTEMENT DES ADOLESCENTS", T(167.0))])
-           + note_lines(NOTE_K, 300, [("> PAYER POUR AVOIR", T(172.0)), ("  LE DROIT DE TRAVAILLER", T(172.9))]))
+S.UNDER = (note_lines(NOTE_W, 380, [("> UN PAYS FRAGILISÉ", T(133.2)), ("> DIFFICULTÉS ÉCONOMIQUES", T(135.5)),
+                                     ("> INÉGALITÉS", T(137.2)), ("> MANQUE DE PERSPECTIVES", T(138.6))])
+           + note_lines(NOTE_C, 380, [("> CONTRÔLE DES TERRITOIRES", T(161.6)), ("> EXTORSION DES COMMERÇANTS", T(162.6)),
+                                       ("> MENACES SUR LES HABITANTS", T(164.8)), ("> RECRUTEMENT DES ADOLESCENTS", T(166.4))])
+           + note_lines(NOTE_K, 300, [("> PAYER POUR AVOIR", T(171.0)), ("  LE DROIT DE TRAVAILLER", T(172.0))]))
 S.SRC = [(0, "Photo : portrait officiel de Nayib Bukele"), (.8, "Carte : Natural Earth (domaine public)"),
          (T(100.6), ""), (T(105.4), "Carte : Natural Earth (domaine public)"), (T(110.9), ""),
          (T(120.6), "Photo : guerre civile salvadorienne, archives"), (T(131.1), ""),
@@ -149,6 +149,7 @@ def build():
     E.add(paper("UN PETIT COMMERÇANT", ["> PAYER POUR AVOIR", "  LE DROIT DE TRAVAILLER"], 300), *NOTE_K, 2, T(169.2))
     return E.make_stamp("X")
 E.build = build
+EXTRA_CUES = {"film": [[T(120.6), T(131.1)]]}
 
 if __name__ == "__main__":
     run(globals())
