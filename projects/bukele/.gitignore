@@ -1,1 +1,6 @@
 board15.mp4
+partie*_[0-9].mp4
+_*
+vo_all.wav
+*.log
+concat.txt
