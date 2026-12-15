@@ -1,5 +1,7 @@
 # PROMPT : style « tableau d'enquête » (cartes + mouvements), à coller à une IA
 
+IMPORTANT : ne charge AUCUN skill vidéo en plus et ne change PAS le style principal de ma vidéo. Garde mon skill et mon style actuels comme base. Ce qui suit est seulement une BOÎTE À OUTILS d'effets à insérer ponctuellement, en l'adaptant à mon style (mêmes polices et couleurs si elles diffèrent).
+
 Ajoute dans ma vidéo, UNIQUEMENT aux séquences qui en ont besoin (lieux, chiffres, preuves, personnes, liens entre faits), le style visuel décrit ci-dessous. Garde mes autres séquences telles quelles. Pour chaque séquence modifiée, dis-moi le minutage et l'élément utilisé.
 
 ## 1. Principe : un seul grand « monde » et une caméra virtuelle
